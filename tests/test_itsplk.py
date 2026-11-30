@@ -1,4 +1,5 @@
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "itsPLK"))
@@ -81,6 +82,28 @@ local table
         self.assertIn("| next |", again)
         self.assertNotIn("| row |", again)
         self.assertEqual(again.count("## itsPLK 国内加速"), 1)
+
+    def test_sync_catalog_updates_ghproxy_and_removes_old_elfs(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            elf_dir = Path(temporary)
+            (elf_dir / "Demo_v1.elf").write_bytes(b"old")
+            (elf_dir / "Demo_v0.elf").write_bytes(b"older")
+            (elf_dir / "Gone_v1.elf").write_bytes(b"gone")
+            (elf_dir / "Kept_v2.elf").write_bytes(b"missing-new")
+            previous = [
+                {"name": "Demo", "filename": "Demo_v1.elf", "version": "v1"},
+                {"name": "Gone", "filename": "Gone_v1.elf", "version": "v1"},
+                {"name": "Kept", "filename": "Kept_v2.elf", "version": "v2"},
+            ]
+            current = [
+                {"name": "Demo", "filename": "Demo_v2.elf", "version": "v2"},
+                {"name": "Fresh", "filename": "Fresh_v1.elf", "version": "v1"},
+                {"name": "Kept", "filename": "Kept_v3.elf", "version": "v3"},
+            ]
+            (elf_dir / "Demo_v2.elf").write_bytes(b"new")
+            synced = update_itsplk.sync_catalog(previous, current, elf_dir)
+            self.assertEqual([item["filename"] for item in synced], ["Demo_v2.elf", "Fresh_v1.elf", "Kept_v2.elf"])
+            self.assertEqual(sorted(path.name for path in elf_dir.iterdir()), ["Demo_v2.elf", "Kept_v2.elf"])
 
 if __name__ == "__main__":
     unittest.main()

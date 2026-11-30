@@ -23,10 +23,6 @@
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
-  "PrefBar": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "7.XX–13.XX（7.XX 以下未验证）"
-  },
   "TITAN-CORE": {
     "asset_pattern": "\\.elf$",
     "firmware": "未声明"

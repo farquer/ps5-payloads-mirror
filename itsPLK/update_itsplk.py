@@ -347,6 +347,50 @@ class AssetRedirect(urllib.request.HTTPRedirectHandler):
         return urllib.request.Request(newurl, headers={"User-Agent": "ps5-payloads-mirror"})
 
 
+def load_payloads(path):
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    payloads = data.get("payloads", []) if isinstance(data, dict) else []
+    return payloads if isinstance(payloads, list) else []
+
+
+def sync_catalog(previous, current, elf_dir):
+    """Match ghproxy to the current catalog and drop ELF files it no longer names.
+
+    A replaced or removed payload keeps its previous file only when the new file
+    is not on disk, so a failed download does not publish a missing URL.
+    """
+    previous_by_name = {}
+    for item in previous:
+        name = item.get("name")
+        if isinstance(name, str) and name:
+            previous_by_name[name] = item
+    synced = []
+    for item in current:
+        filename = item.get("filename")
+        if not filename or (elf_dir / filename).is_file():
+            synced.append(item)
+            continue
+        old = previous_by_name.get(item.get("name"))
+        old_filename = old.get("filename") if isinstance(old, dict) else None
+        if old_filename and old_filename != filename and (elf_dir / old_filename).is_file():
+            print(f"  Keep {old_filename}: {filename} is not available")
+            synced.append(old)
+        else:
+            synced.append(item)
+    keep = {item.get("filename") for item in synced if item.get("filename")}
+    if elf_dir.exists():
+        for path in elf_dir.iterdir():
+            if path.is_file() and path.name not in keep:
+                print(f"  Remove old file {path.name}")
+                path.unlink()
+    return synced
+
+
 def download_elf(url, filename):
     if not RELEASE_URL.fullmatch(url):
         print(f"  Skip {filename}: not an itsPLK release asset")
@@ -371,6 +415,7 @@ def download_elf(url, filename):
 
 
 def main():
+    previous = load_payloads(OUTPUT)
     catalog = fetch_json(UPSTREAM_V2)
     if not isinstance(catalog, dict) or not isinstance(catalog.get("payloads"), list):
         raise ValueError("Upstream catalog is not a payloads_v2 document")
@@ -392,6 +437,7 @@ def main():
         mirrored.append(copied)
     if not isinstance(icons_doc, dict) or not isinstance(icons, dict):
         raise ValueError("Upstream icons.json is not an icon catalog")
+    mirrored = sync_catalog(previous, mirrored, ELF_DIR)
     atomic_json(ICONS_JSON, icons_doc)
     atomic_json(OUTPUT, proxy_catalog({
         "name": catalog_name(OUTPUT, catalog.get("name") or "PS5 Payloads"),
