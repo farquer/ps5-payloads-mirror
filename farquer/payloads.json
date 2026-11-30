@@ -42,6 +42,19 @@
       "icon_key": "c2f3e94d2d6cf2922475c217391172fdbd276b31d2cf6ad669665e3cfdefc2c7"
     },
     {
+      "name": "GTAVI-UnlockFPS",
+      "filename": "GTAVI-UnlockFPS_v1.20.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/GTAVI-UnlockFPS_v1.20.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
+      "description": "解除 GTA VI 的 30 帧上限，并调整内部渲染分辨率。",
+      "last_update": "2026-11-30",
+      "version": "v1.20",
+      "category": "Utilities & Tools",
+      "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6",
+      "icon_key": "2cab8cffc2172f3b4326f331dd16e30a96c414fc684390e8d08ae7987cfc22fb"
+    },
+    {
       "name": "kraken-mount",
       "filename": "kraken-mount_v0.4.3.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kraken-mount_v0.4.3.elf",
@@ -53,19 +66,6 @@
       "category": "Utilities & Tools",
       "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
-    },
-    {
-      "name": "GTAVI-UnlockFPS",
-      "filename": "GTAVI-UnlockFPS_v1.18.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/GTAVI-UnlockFPS_v1.18.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
-      "description": "解除 GTA VI 的 30 帧上限，并调整内部渲染分辨率。",
-      "last_update": "2026-11-28",
-      "version": "v1.18",
-      "category": "Utilities & Tools",
-      "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
-      "icon_key": "2cab8cffc2172f3b4326f331dd16e30a96c414fc684390e8d08ae7987cfc22fb"
     },
     {
       "name": "PS5-Cleanup",
