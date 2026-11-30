@@ -1,0 +1,59 @@
+---
+name: farquer-payloads
+description: >-
+  维护 farquer/ps5-payloads-mirror 的 farquer 与 itsPLK 目录、ELF、图标和清单。
+  在用户要求新增或更新 payload、替换 ELF、改图标、改固件、推送，或提到 farquer、itsPLK、
+  payloads.json、jsDelivr 时使用。
+---
+
+# farquer payloads
+
+在仓库根目录操作。`catalog.py` 的路径相对当前目录。
+
+## 清单
+
+`save_catalog` / `load_catalog` 同时维护这三份文件，不要只改其中一份：
+
+- `farquer/payloads.json`：直链。公开字段只有 `name`、`filename`、`url`、`source`、`source_direct`、`description`、`last_update`、`version`、`category`、`checksum`、`icon_key`。
+- `farquer/payloads_ghproxy.json`：只把每条 `url` 改成 jsDelivr，其它字段保持原样。
+- `farquer/meta.json`：只放 `asset_pattern`、`extract_file`、`firmware`。
+
+三份目录的 `name` 已由用户改过。`save_catalog` 会保留已有名字，不要改写。
+
+`url` 用 `https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/{filename}`。ghproxy 的 `url` 用 `https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/{filename}`。`source` 指向上游 releases 页，`source_direct` 是上游文件地址，这两项不要改成 jsDelivr。
+
+## 新增或替换
+
+1. 用户给了本地 ELF，就用那份字节，不要重新下载。只给了仓库地址时，取该仓库最新 Release 里的 ELF。
+2. GitHub 用 `farquer/update_payloads.py` 的 `github_latest_from_pages`。本机没有 `gh`，`api.github.com` 容易 403。Codeberg 等 Forgejo 用 `https://{domain}/api/v1/repos/{owner}/{repo}/releases/latest`。不要发 HEAD 请求。
+3. 下载只跟随 `github.com`、`release-assets.githubusercontent.com`、`objects.githubusercontent.com`。确认文件以 `\x7fELF` 开头，再算 sha256。
+4. 镜像文件名是 `{name}_{version}.elf`，放进 `farquer/elf/`。被替换的旧 ELF 删掉。
+5. 版本默认用 Release tag。用户说名称到某处为止、后面才是版本时，按他说的切开，不要自行加 `v`。
+6. 说明写一句话中文，只根据 README 或 Release 正文，不编造功能。固件写进 `firmware`：项目写了要求就用要求；没写范围就写 `未声明`。
+7. `asset_pattern` 只命中这次的 ELF，排除同 Release 的 `.zip`、`.sha256` 和其它 ELF。
+8. 越狱类用 `System & Jailbreak`，其它用 `Utilities & Tools`。
+9. `last_update` 用 Release 发布日期。本地 ELF 没有发布日期时用当天。保存后按 `last_update` 降序排列。
+10. 清单只收 ELF。Release 里另有 XML 或压缩包、且不是这条 payload 时不要放进目录，回复里说明。
+
+## 图标
+
+新图标是 128×128 的 PNG，圆角不要描边。在 8 倍尺寸绘制，缩小前对 RGB 做 alpha 预乘，否则透明角会混出深色边。`convert_image_to_data_uri` 传入文件路径字符串，再交给 `assign_icon`。
+
+已有图标保持不动，除非用户要求更换。README 引用 `farquer/icon/{name}.png`。不要调用 `update_readme()`，它会按 data URI 的类型重写 `farquer/icon/` 下全部图标，png 可能变成 jpg。
+
+## README
+
+farquer 表格只在 `<!-- PAYLOADS_START -->` 与 `<!-- PAYLOADS_END -->` 之间改对应行。itsPLK 表格只在它自己的标记之间，链接保持 GitHub 直链。标记以外的文字不要改。itsPLK 自动更新写进表格的上游原文，即使看起来不完整，也不要顺手改写。
+
+## 定时任务
+
+- `update_farquer_mirror.yml` 按每条 `source` 查最新 Release，沿用已有 `name` 和 `asset_pattern`，更新版本、文件名、checksum 和 `last_update`。说明、固件和图标 key 保留。
+- `source` 指向本仓库时，只会在本仓库 Release 里找匹配 ELF，不会去别的项目拉新版本。
+- `update_itsPLK_mirror.yml` 同步上游清单和 `itsPLK/icons.json`。
+- 两个任务都在 `git push` 成功后，请求 `https://purge.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/.../payloads_ghproxy.json` 刷新自己的那份 JSON。ELF 文件名随版本变化，不刷新。
+
+## 提交
+
+只在用户要求提交或 push 时做。提交信息是 `AI: #000000 ` 加 50 字以内的中文祈使句。不要提交 `.idea/` 和密钥。
+
+push 前先 `git fetch`。远端超前时，把本次改动 `git stash push -u`，`git pull --ff-only`，再 `stash pop`。冲突时保留远端已经更新的其它 payload，再把本次改动重新写回。不要 force-push。
