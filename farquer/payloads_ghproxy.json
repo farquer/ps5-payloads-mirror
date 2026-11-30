@@ -16,6 +16,19 @@
       "icon_key": "f848267a81be68a60dabf02e963041b52c6cd5a7e14903b2f12552fcc140c96c"
     },
     {
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.00.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng_v1.00.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
+      "last_update": "2026-11-30",
+      "version": "v1.00",
+      "category": "System & Jailbreak",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "icon_key": "2692d09aa3f1003392769abeac8fd676b78aad84c3b48cc438af53d5ebe3f5ce"
+    },
+    {
       "name": "VI-Patch",
       "filename": "VI-Patch_v1.7.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/VI-Patch_v1.7.elf",
