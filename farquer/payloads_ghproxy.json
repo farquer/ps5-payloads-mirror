@@ -16,6 +16,19 @@
       "icon_key": "f848267a81be68a60dabf02e963041b52c6cd5a7e14903b2f12552fcc140c96c"
     },
     {
+      "name": "VI-Patch",
+      "filename": "VI-Patch_v1.7.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/VI-Patch_v1.7.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7/vi-patch.elf",
+      "description": "给 PS5 上的 GTA VI 打补丁，默认开启 60 帧和天气修复。",
+      "last_update": "2026-11-29",
+      "version": "v1.7",
+      "category": "Utilities & Tools",
+      "checksum": "86e7ee2217b0e78788663be3e9a4bd89e9e9f53b318d648cbf37a4914f749e81",
+      "icon_key": "c2f3e94d2d6cf2922475c217391172fdbd276b31d2cf6ad669665e3cfdefc2c7"
+    },
+    {
       "name": "GTAVI-UnlockFPS",
       "filename": "GTAVI-UnlockFPS_v1.18.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/GTAVI-UnlockFPS_v1.18.elf",
