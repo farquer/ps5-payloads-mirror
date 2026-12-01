@@ -184,9 +184,12 @@ def readme_icon(item):
     directory = str(ROOT / "farquer" / "icon")
     os.makedirs(directory, exist_ok=True)
     filename = re.sub(r"[^A-Za-z0-9._-]", "_", item.get("name", "icon")) + "." + ext
+    image = base64.b64decode(encoded)
     with open(os.path.join(directory, filename), "wb") as icon_file:
-        icon_file.write(base64.b64decode(encoded))
-    return f'<img src="farquer/icon/{filename}" width="36" alt="">'
+        icon_file.write(image)
+    revision = hashlib.sha256(image).hexdigest()[:12]
+    url = f"https://raw.githubusercontent.com/{MIRROR_OWNER}/{MIRROR_REPO}/main/farquer/icon/{filename}?v={revision}"
+    return f'<img src="{url}" width="36" alt="">'
 
 def update_readme():
     try:

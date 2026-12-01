@@ -1,6 +1,12 @@
 name: Update farquer mirror
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - farquer/icon/**
+      - farquer/icons.json
+      - farquer/payloads_ghproxy.json
   schedule:
     - cron: '0 0 * * *' # Daily at midnight UTC
   workflow_dispatch:
@@ -24,14 +30,17 @@ jobs:
         run: python3 -m unittest discover -s tests
 
       - name: Pull latest
+        if: github.event_name != 'push'
         run: git pull --rebase origin main
 
       - name: Run farquer update
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python farquer/update_payloads.py
 
       - name: Commit and push
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git add farquer README.md
