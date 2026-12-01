@@ -81,6 +81,19 @@
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
+      "name": "ZhiThemes",
+      "filename": "ZhiThemes_v0.1.1-alpha.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ZhiThemes_v0.1.1-alpha.elf",
+      "source": "https://github.com/itsRealZhi/ZhiThemes/releases",
+      "source_direct": "https://github.com/itsRealZhi/ZhiThemes/releases/download/v0.1.1-alpha/ZhiThemes.elf",
+      "description": "为 PS5 主界面自定义主题、壁纸、游戏封面和文件夹，支持网页编辑。",
+      "last_update": "2026-11-23",
+      "version": "v0.1.1-alpha",
+      "category": "Utilities & Tools",
+      "checksum": "9b10d1cd2e5f2dcdce482790fa3e9bdd0fcd7797ca6550683439db64c61209c1",
+      "icon_key": "c8a9a58e19e5d151ab7d31d41dcc879bf37ab98a9c7d6e49f851de0a47d36756"
+    },
+    {
       "name": "TITAN-CORE",
       "filename": "TITAN-CORE_v1.0.0.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/TITAN-CORE_v1.0.0.elf",
@@ -92,6 +105,19 @@
       "category": "Utilities & Tools",
       "checksum": "50f074700fc4f427ae87fb2cb986ad07d633ef01799077953817a6ffded7f91d",
       "icon_key": "3b1755cd01193c8fc83a1e5bf388ba8f785b1f4b675b73a115964971e70a12db"
+    },
+    {
+      "name": "PS5-TabShifter",
+      "filename": "PS5-TabShifter_v1.4.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-TabShifter_v1.4.0.elf",
+      "source": "https://github.com/xvvulcanvx/PS5-TabShifter/releases",
+      "source_direct": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/download/v1.4.0/TabShifter.elf",
+      "description": "在游戏和媒体标签之间移动应用，并可隐藏或固定主界面图标。",
+      "last_update": "2026-11-13",
+      "version": "v1.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
+      "icon_key": "1501e8d26d9b0492f69523706d05cca1472357c401b7968832ee4f75e1a6ae3c"
     },
     {
       "name": "PlayTime",

@@ -23,9 +23,17 @@
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
+  "ZhiThemes": {
+    "asset_pattern": "^ZhiThemes\\.elf$",
+    "firmware": "4.03、6.02、7.00、9.00–13.60"
+  },
   "TITAN-CORE": {
     "asset_pattern": "\\.elf$",
     "firmware": "未声明"
+  },
+  "PS5-TabShifter": {
+    "asset_pattern": "^TabShifter\\.elf$",
+    "firmware": "5.00–13.60"
   },
   "PlayTime": {
     "asset_pattern": "PlayTime.*\\.elf$",
