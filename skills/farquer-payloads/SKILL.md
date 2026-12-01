@@ -50,7 +50,7 @@ farquer 表格只在 `<!-- PAYLOADS_START -->` 与 `<!-- PAYLOADS_END -->` 之�
 - `update_farquer_mirror.yml` 按每条 `source` 查最新 Release，沿用已有 `name` 和 `asset_pattern`，更新版本、文件名、checksum 和 `last_update`。说明、固件和图标 key 保留。
 - `source` 指向本仓库时，只会在本仓库 Release 里找匹配 ELF，不会去别的项目拉新版本。
 - `update_itsPLK_mirror.yml` 按上游清单重写 `itsPLK/payloads_ghproxy.json` 和 `itsPLK/icons.json`。新增、删除和版本升级都体现在这份 ghproxy 清单里。新 ELF 已落盘后，删除 `itsPLK/elf/` 中不再被清单引用的旧文件。新文件下载失败时保留该条目的上一份 ELF 和清单记录。
-- 两个任务都在 `git push` 成功后，请求 `https://purge.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/.../payloads_ghproxy.json` 刷新自己的那份 JSON。ELF 文件名随版本变化，不刷新。
+- 两个任务都在 `git push` 成功后，刷新自己的 `payloads_ghproxy.json` 和 `icons.json`。ELF 文件名随版本变化，不刷新。直链 `payloads.json` 走 `raw.githubusercontent.com`，不经过 jsDelivr。
 
 ## 提交
 
