@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "VI-Patch",
+      "filename": "VI-Patch_v1.8.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.8.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "description": "给 PS5 上的 GTA VI 打补丁，默认开启 60 帧和天气修复。",
+      "last_update": "2026-12-01",
+      "version": "v1.8",
+      "category": "Utilities & Tools",
+      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
+    },
+    {
+      "name": "GTAVI-UnlockFPS",
+      "filename": "GTAVI-UnlockFPS_v1.30.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/GTAVI-UnlockFPS_v1.30.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "description": "解除 GTA VI 的 30 帧上限，并调整内部渲染分辨率。",
+      "last_update": "2026-12-01",
+      "version": "v1.30",
+      "category": "Utilities & Tools",
+      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
       "name": "kstuff-1.15-dr",
       "filename": "kstuff-1.15-dr_test6-stable.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-1.15-dr_test6-stable.elf",
@@ -27,32 +53,6 @@
       "category": "System & Jailbreak",
       "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
-    },
-    {
-      "name": "VI-Patch",
-      "filename": "VI-Patch_v1.7.5.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.7.5.elf",
-      "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf",
-      "description": "给 PS5 上的 GTA VI 打补丁，默认开启 60 帧和天气修复。",
-      "last_update": "2026-11-30",
-      "version": "v1.7.5",
-      "category": "Utilities & Tools",
-      "checksum": "5482c22754c93d501d875e4a4f6608dd1659ec22399960d904dcd2ffa62afe1c",
-      "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
-    },
-    {
-      "name": "GTAVI-UnlockFPS",
-      "filename": "GTAVI-UnlockFPS_v1.21.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/GTAVI-UnlockFPS_v1.21.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
-      "description": "解除 GTA VI 的 30 帧上限，并调整内部渲染分辨率。",
-      "last_update": "2026-11-30",
-      "version": "v1.21",
-      "category": "Utilities & Tools",
-      "checksum": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "kraken-mount",
