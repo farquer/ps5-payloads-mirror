@@ -1,6 +1,6 @@
 # PS5 Payloads 镜像源
 
-自动镜像常用的  PlayStation 5 payload，每日定时更新，plmgr 能一键安装和识别更新一键更新。
+自动镜像常用的  PlayStation 5 payload，每小时更新一次，plmgr 能一键安装和识别更新一键更新。
 
 Fork 自 https://github.com/itsPLK/ps5-payloads-mirror. 
 

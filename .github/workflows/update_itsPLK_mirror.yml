@@ -2,7 +2,7 @@ name: Update itsPLK mirror
 
 on:
   schedule:
-    - cron: '0 16 * * *' # 北京时间 00:00
+    - cron: '45 * * * *'
   workflow_dispatch:
 
 permissions:
