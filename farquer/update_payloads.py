@@ -189,7 +189,7 @@ def readme_icon(item):
         icon_file.write(image)
     revision = hashlib.sha256(image).hexdigest()[:12]
     url = f"https://raw.githubusercontent.com/{MIRROR_OWNER}/{MIRROR_REPO}/main/farquer/icon/{filename}?v={revision}"
-    return f'<img src="{url}" width="36" alt="">'
+    return f'<img src="{url}" width="128" alt="">'
 
 def update_readme():
     try:

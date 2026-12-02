@@ -283,7 +283,7 @@ def icon_markup(item, icons):
         return "", None
     ext, raw = parsed
     filename = re.sub(r"[^A-Za-z0-9._-]", "_", item.get("name") or "icon") + "." + ext
-    return f'<img src="itsPLK/icon/{filename}" width="36" alt="">', (filename, raw)
+    return f'<img src="itsPLK/icon/{filename}" width="128" alt="">', (filename, raw)
 
 
 def render_table(payloads, icons):

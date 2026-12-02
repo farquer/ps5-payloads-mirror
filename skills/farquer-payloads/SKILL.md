@@ -39,9 +39,10 @@ description: >-
 
 1. 先检查上游仓库的 README、资源目录、发布资产、`icons.json` 和启动器资源。优先用上游明确用于该项目的图标或标志，保留原构图和透明度。检查源码生成的启动图标，确认它符合本流程的可辨识度要求。
 2. 找不到合适的上游图标时，按项目名称和 README 记载的主要功能设计。用能看出功能的主体图形，例如移动应用用标签卡片与方向箭头，画面调校用显示器与调节滑杆。用可读的项目名或常用短名辅助识别。纯色或渐变底配首字母、缩写或项目名的排版不作为成品。
-3. 输出 128×128 PNG。新绘制的方形图标用无描边圆角。在 8 倍尺寸绘制，缩小前对 RGB 做 alpha 预乘，避免透明角出现深色边。检查 128×128 成品和 README 的 36 像素预览，确保主体清晰、文字可辨、边缘干净。
+3. 输出 128×128 PNG。新绘制的方形图标用无描边圆角。在 8 倍尺寸绘制，缩小前对 RGB 做 alpha 预乘，避免透明角出现深色边。README 表格的图标使用 `width="128"` 并保留原始宽高比。检查 README 中的成品，确保主体清晰、文字可辨、边缘干净。
 4. 每次换图都同步处理 `farquer/icon/` 的图片文件、README 的对应行、`farquer/icons.json`、`farquer/payloads.json` 和 `farquer/payloads_ghproxy.json`。将图标路径字符串传给 `convert_image_to_data_uri`，用 `assign_icon` 和 `save_catalog` 更新索引与清单。将索引里新图标的解码字节写入图片文件，让 README 和目录使用同一份图。核对两份清单的 `icon_key` 均能解析到这些字节。
 5. 更新 README 对应行的图片 URL。使用 `https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/icon/{filename}?v={sha256前12位}`，用实际图片字节计算版本号。定时更新也按相同规则生成链接。发布后分别检查 README 图片 URL、GitHub 原始图片以及 jsDelivr 上的清单和图标索引。确认 CDN 返回新 `icon_key` 并能解析到新图标。
+6. 提交换图前逐项核对：两个清单为目标条目使用同一个 `icon_key`，`icons.json` 对应条目解码后与 `farquer/icon/` 的 PNG 逐字节一致，README 对应行指向该 PNG，版本号与图片哈希匹配，并以 128 像素宽显示。把这些关联改动一起提交。
 
 单次换图只处理目标条目及其图片。手动更新 README 对应行，`update_readme()` 用于定时重建整张表，会按 data URI 类型导出全表图标。
 
