@@ -11,6 +11,10 @@
     "asset_pattern": "GTAVI\\.UnlockFPS.*\\.elf$",
     "firmware": "已越狱 PS5 / PS5 Pro；GTA VI v01.002.001（PPSA01547、PPSA29660、PPSA38500）"
   },
+  "LPZ-Framegen": {
+    "asset_pattern": "lpz_framegen\\.elf$",
+    "firmware": "已越狱 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
+  },
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",
     "firmware": "<= 13.6"
@@ -43,8 +47,16 @@
     "asset_pattern": "PlayTime.*\\.elf$",
     "firmware": "随 loader 支持的全部固件"
   },
+  "ps5-account-activator": {
+    "asset_pattern": "AIO-Activator.*\\.elf$",
+    "firmware": "未声明"
+  },
   "any-pad": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.01 已测试"
+  },
+  "ps5-account-tools": {
+    "asset_pattern": "ps5-account-tools.*\\.elf$",
+    "firmware": "未声明"
   }
 }

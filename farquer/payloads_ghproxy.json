@@ -42,6 +42,19 @@
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
+      "name": "LPZ-Framegen",
+      "filename": "LPZ-Framegen_v1.2.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/LPZ-Framegen_v1.2.1.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf",
+      "description": "在已越狱的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
+      "last_update": "2026-12-01",
+      "version": "v1.2.1",
+      "category": "Utilities & Tools",
+      "checksum": "308be348f53bd73c462a4dcc2ad6401b601600c2c88959846b0da15d153dc611",
+      "icon_key": "449378bc02e7e53a020c8358dc00ffb70672b72483584f5e9fa69ba6ae5c6058"
+    },
+    {
       "name": "kstuff-1.15-dr",
       "filename": "kstuff-1.15-dr_test6-stable.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-1.15-dr_test6-stable.elf",
@@ -146,6 +159,19 @@
       "icon_key": "7ca6659b5988fb89c4707e05f8e7d128c46c4ef5910da6334d7b38b5de8b90ba"
     },
     {
+      "name": "ps5-account-activator",
+      "filename": "ps5-account-activator_v2.1.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-account-activator_v2.1.0.elf",
+      "source": "https://github.com/Epinorr/ps5-account-activator/releases",
+      "source_direct": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.1.0/AIO-Activator_v2.1.0.elf",
+      "description": "一次完成当前用户的离线账号激活和 NP 假登录。",
+      "last_update": "2026-10-17",
+      "version": "v2.1.0",
+      "category": "Utilities & Tools",
+      "checksum": "92ef418c503aea340b058485b42f917f2ceedcc4b64acd6867d20cc30c9e93ff",
+      "icon_key": "45da72b216dd1ddfa7dc22a87a2865be2f75c3dbab703272fdc302fdbdd6d44b"
+    },
+    {
       "name": "any-pad",
       "filename": "any-pad_v0.9.5-beta.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/any-pad_v0.9.5-beta.elf",
@@ -157,6 +183,19 @@
       "category": "Utilities & Tools",
       "checksum": "08ebdc013810d2a54f879ac3033a969c62280dccfc2a1ea4a04b161b891db816",
       "icon_key": "3f173e67657611239a7640b73c77e5955d4694494c5bbce2a7d5211ddad3b068"
+    },
+    {
+      "name": "ps5-account-tools",
+      "filename": "ps5-account-tools_v1.2.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-account-tools_v1.2.elf",
+      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
+      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+      "description": "在 6769 端口提供网页，用来管理本地账号、离线激活、假登录并更换头像。",
+      "last_update": "2026-09-19",
+      "version": "v1.2",
+      "category": "Utilities & Tools",
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+      "icon_key": "77e2bdec0a4ff2a4ab1a29746830a0af9d2c793bd7c89f1db807ed759ea7eac6"
     }
   ]
 }
