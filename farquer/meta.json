@@ -9,11 +9,11 @@
   },
   "GTAVI-UnlockFPS": {
     "asset_pattern": "GTAVI\\.UnlockFPS.*\\.elf$",
-    "firmware": "已越狱 PS5 / PS5 Pro；GTA VI v01.002.001（PPSA01547、PPSA29660、PPSA38500）"
+    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001（PPSA01547、PPSA29660、PPSA38500）"
   },
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
-    "firmware": "已越狱 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
+    "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
   },
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",

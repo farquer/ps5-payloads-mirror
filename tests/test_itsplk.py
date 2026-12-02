@@ -19,7 +19,7 @@ class ItsplkTests(unittest.TestCase):
             ("Supports firmwares <b>6.00&ndash;13.60</b>.", "6.00–13.60"),
             ("A PS5 able to run payloads (Jailbroken 1.00 - 13.60).", "1.00–13.60"),
             ("Tested on firmware **11.60**.", "11.60 已测试"),
-            ("**Compatibility:** Supports all Jailbroken PS5 firmwares running **[Kstuff-lite v1.07+](https://github.com/EchoStretch/kstuff-lite)**.", "全部已越狱固件（需 kstuff-lite v1.07+）"),
+            ("**Compatibility:** Supports all Jailbroken PS5 firmwares running **[Kstuff-lite v1.07+](https://github.com/EchoStretch/kstuff-lite)**.", "全部已折腾固件（需 kstuff-lite v1.07+）"),
             ("FW  4.03 about 20 MB/s", "未声明"),
         ]
         for text, expected in cases:

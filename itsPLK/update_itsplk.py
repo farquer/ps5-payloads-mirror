@@ -40,38 +40,38 @@ README_URL = re.compile(
 )
 # 各项目 README 首页的一句话说明。定时任务仍会重新读取 README 来更新固件。
 HOMEPAGE_SUMMARY = {
-    "ps5upload": "把游戏、应用和自制程序传到已越狱 PS5，断线后可以续传。",
+    "ps5upload": "把游戏、应用和自制程序传到已折腾 PS5，断线后可以续传。",
     "ps5-dump-forge": "在 PS5、Windows、macOS 和 Linux 上转换并编辑游戏转储和多种封装格式。",
     "NeoEnabler": "让 PS4 游戏在 PS5 上以 PS4 Pro 模式和更高分辨率运行。",
-    "PS5Save": "用 USB 自动备份已越狱 PS5 的游戏存档和文件。",
-    "ps4mount": "不安装到主机，直接从 USB 在已越狱 PS5 上运行 PS4 假 PKG。",
-    "garlic-savemgr": "在已越狱 PS5 上解密、加密和浏览存档，自带网页界面。",
+    "PS5Save": "用 USB 自动备份已折腾 PS5 的游戏存档和文件。",
+    "ps4mount": "不安装到主机，直接从 USB 在已折腾 PS5 上运行 PS4 假 PKG。",
+    "garlic-savemgr": "在已折腾 PS5 上解密、加密和浏览存档，自带网页界面。",
     "ps5-web-file-manager": "带网页界面的 PS5 文件管理器，用来把游戏转储从 USB 拷到内置存储。",
     "LiveShell": "给 PS5 主界面使用可下载的动画壁纸。",
     "WebKit-Autoloader-Installer": "自动加载 WebKit 漏洞和 ELF payload。",
-    "ftpsrv": "在已越狱 PS4 或 PS5 上运行的 FTP 服务器，端口 2121。",
-    "ShadowMountPlus": "在已越狱 PS5 后台自动挂载镜像。",
-    "CheatRunner": "在已越狱 PS5 上通过网页使用的金手指训练器。",
+    "ftpsrv": "在已折腾 PS4 或 PS5 上运行的 FTP 服务器，端口 2121。",
+    "ShadowMountPlus": "在已折腾 PS5 后台自动挂载镜像。",
+    "CheatRunner": "在已折腾 PS5 上通过网页使用的金手指训练器。",
     "zftpd": "零拷贝 FTP 服务，同时提供主机 payload。",
     "WelcomeHubActivator": "在 PS5 上启用 Welcome Hub。",
-    "elfldr": "给已越狱 PS5 用的 ELF 加载器，加载后在后台持续运行。",
+    "elfldr": "给已折腾 PS5 用的 ELF 加载器，加载后在后台持续运行。",
     "pldmgr": "用网页管理、导入并自动加载 PS5 payload。",
-    "ps5-exporter": "给已越狱 PS5 用的 Prometheus 导出器。",
+    "ps5-exporter": "给已折腾 PS5 用的 Prometheus 导出器。",
     "onionHEN": "面向 PS5 的一体化 HEN 和工具箱。",
     "ps-patch-system": "应用补丁系统。",
     "PKG-Manager": "在 PS5 上浏览并安装 USB、光盘或 SMB 共享中的 PKG。",
     "ps5-app-dumper": "把 PS5 应用文件从 pfsmnt 导出到已连接的 USB 存储。",
-    "ps5debug-NG": "运行在已越狱 PS5 用户态里的调试 payload。",
+    "ps5debug-NG": "运行在已折腾 PS5 用户态里的调试 payload。",
     "kstuff-lite": "kstuff 的精简版。",
-    "ftpsrv-drakmor": "drakmor 维护的 ftpsrv，在已越狱 PS4 或 PS5 上提供 FTP。",
+    "ftpsrv-drakmor": "drakmor 维护的 ftpsrv，在已折腾 PS4 或 PS5 上提供 FTP。",
     "ps5-linux-loader": "利用 HV 漏洞，在 PS5 Phat、Slim 和 Pro 上启动 Linux。",
     "ps5-date-time-sync": "用公共 NTP 服务器恢复 PS5 的系统日期和时间。",
     "BFpilot": "在 PS5 上通过浏览器使用的轻量文件管理器。",
     "nanoDNS": "在 PS4 或 PS5 上运行的本地 DNS 代理。",
-    "websrv": "在已越狱 PS5 上运行的简易网页服务器，端口 8080。",
-    "shsrv": "在已越狱 PS5 上提供类 telnet 的简易 shell，端口 2323。",
-    "klogsrv": "把已越狱主机的 /dev/klog 转发到端口 3232。",
-    "Lapy-JB-Daemon": "模仿 etaHEN 按需越狱接口的独立守护进程。",
+    "websrv": "在已折腾 PS5 上运行的简易网页服务器，端口 8080。",
+    "shsrv": "在已折腾 PS5 上提供类 telnet 的简易 shell，端口 2323。",
+    "klogsrv": "把已折腾主机的 /dev/klog 转发到端口 3232。",
+    "Lapy-JB-Daemon": "模仿 etaHEN 按需折腾接口的独立守护进程。",
     "BackPork": "游戏启动时自动挂载系统库，用来旁加载。",
     "etaHEN": "一体化的 PS5 Homebrew Enabler。",
 }
@@ -214,7 +214,7 @@ def firmware_from_readme(text):
     plain = clean_inline(text)
     matched = re.search(r"Supports all Jailbroken PS5 firmwares running.*?[Kk]stuff-lite v([0-9.]+)\+", plain)
     if matched:
-        return f"全部已越狱固件（需 kstuff-lite v{matched.group(1)}+）"
+        return f"全部已折腾固件（需 kstuff-lite v{matched.group(1)}+）"
     matched = re.search(r"[Ss]upports firmwares?\s+(\d+\.\d+)\s*-\s*(\d+\.\d+)", plain)
     if matched:
         return f"{matched.group(1)}–{matched.group(2)}"

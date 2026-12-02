@@ -31,7 +31,7 @@ description: >-
 5. 版本默认用 Release tag。用户说名称到某处为止、后面才是版本时，按他说的切开，不要自行加 `v`。
 6. 说明写一句话中文，只根据 README 或 Release 正文，不编造功能。固件写进 `firmware`：项目写了要求就用要求；没写范围就写 `未声明`。
 7. `asset_pattern` 只命中这次的 ELF，排除同 Release 的 `.zip`、`.sha256` 和其它 ELF。
-8. 越狱类用 `System & Jailbreak`，其它用 `Utilities & Tools`。
+8. 折腾类用 `System & Jailbreak`，其它用 `Utilities & Tools`。
 9. `last_update` 用 Release 发布日期。本地 ELF 没有发布日期时用当天。保存后按 `last_update` 降序排列。
 10. 清单只收 ELF。Release 里另有 XML 或压缩包、且不是这条 payload 时不要放进目录，回复里说明。
 
