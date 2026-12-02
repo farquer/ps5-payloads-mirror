@@ -3,16 +3,29 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.02.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.02.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
+      "last_update": "2026-12-02",
+      "version": "v1.02",
+      "category": "System & Jailbreak",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
+    },
+    {
       "name": "VI-Patch",
-      "filename": "VI-Patch_v1.8.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.8.elf",
+      "filename": "VI-Patch_v1.9.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.9.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
       "description": "给 PS5 上的 GTA VI 打补丁，默认开启 60 帧和天气修复。",
       "last_update": "2026-12-01",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "Utilities & Tools",
-      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994",
       "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
     },
     {
@@ -40,19 +53,6 @@
       "category": "System & Jailbreak",
       "checksum": "3e2d7b1b9eebc7fc8ee41f52c123037a26d37e9096a84188a9cc1a1fb51a2079",
       "icon_key": "f15706fd4f64ec720b22e7a6b6a52f2b5a553e6a18262c7f8109e6c8cfa4c194"
-    },
-    {
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.00.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.00.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
-      "last_update": "2026-11-30",
-      "version": "v1.00",
-      "category": "System & Jailbreak",
-      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
-      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
     },
     {
       "name": "kraken-mount",

@@ -1,4 +1,8 @@
 {
+  "kstuff-ng": {
+    "asset_pattern": "kstuff\\.elf$",
+    "firmware": "1.00–13.60"
+  },
   "VI-Patch": {
     "asset_pattern": "vi-patch.*\\.elf$",
     "firmware": "GTA VI v01.002.001 / v01.002.002（PPSA38500）"
@@ -10,10 +14,6 @@
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",
     "firmware": "<= 13.6"
-  },
-  "kstuff-ng": {
-    "asset_pattern": "kstuff\\.elf$",
-    "firmware": "1.00–13.60"
   },
   "kraken-mount": {
     "asset_pattern": "\\.elf$",
