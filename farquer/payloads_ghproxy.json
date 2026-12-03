@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icons.json",
+  "icons_url": "icon-index/5c62eacb9d13d10686cf0ba1cd603da2098d3ae6a19fe0405d82ca955cb6decf.json",
   "payloads": [
     {
       "name": "kstuff-ng",

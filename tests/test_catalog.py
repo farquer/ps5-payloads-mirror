@@ -35,6 +35,25 @@ class CatalogTests(unittest.TestCase):
         self.assertIsNone(catalog.payload_icon(first))
         self.assertEqual(catalog.payload_icon(second), image)
         self.assertEqual(catalog.load_catalog(), [first, second])
+    def test_proxy_keeps_an_icon_snapshot_for_each_catalog_revision(self):
+        item = {'name': 'Demo'}
+        def publish():
+            catalog.save_catalog([item])
+            url = json.loads(catalog.CATALOG_GHPROXY.read_text())['icons_url']
+            return catalog.FARQUER / url
+
+        first_image = 'data:image/png;base64,YQ=='
+        catalog.assign_icon(item, first_image)
+        first_key = item['icon_key']
+        first = publish()
+        catalog.assign_icon(item, 'data:image/png;base64,Yg==')
+        second = publish()
+        self.assertNotEqual(first, second)
+        self.assertEqual(json.loads(first.read_text())['icons'], {first_key: first_image})
+        self.assertEqual(json.loads(second.read_text())['icons'], catalog.load_icons())
+        item['version'] = '2.0'
+        self.assertEqual(publish(), second)
+
     def test_invalid_images_do_not_change_files_or_entries(self):
         for image in ['https://bad.invalid/image.png', 'data:image/png;base64,', 'data:image/png;base64,!bad', 'data:image/png;base64,'+'A'*13000]:
             entry={'name':'One'}

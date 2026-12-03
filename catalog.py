@@ -95,9 +95,21 @@ def save_catalog(payloads):
         "icons_url": "icons.json",
         "payloads": public,
     }
-    atomic_json(CATALOG, wrapped)
     proxied = proxy_catalog(wrapped)
     proxied["name"] = proxy_name
+    if ICONS.exists():
+        icons = load_icons()
+        for item in public:
+            key = item.get("icon_key")
+            if key and key not in icons:
+                raise ValueError(f"Missing icon for {item['name']}: {key}")
+        encoded = json.dumps(icons, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        digest = hashlib.sha256(encoded).hexdigest()
+        snapshot = FARQUER / "icon-index" / f"{digest}.json"
+        if not snapshot.exists():
+            atomic_json(snapshot, {"icons": icons})
+        proxied["icons_url"] = snapshot.relative_to(FARQUER).as_posix()
+    atomic_json(CATALOG, wrapped)
     atomic_json(CATALOG_GHPROXY, proxied)
     meta = {}
     for item in payloads:

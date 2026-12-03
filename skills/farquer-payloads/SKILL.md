@@ -15,7 +15,7 @@ description: >-
 `save_catalog` / `load_catalog` 同时维护这三份文件，不要只改其中一份：
 
 - `farquer/payloads.json`：直链。公开字段只有 `name`、`filename`、`url`、`source`、`source_direct`、`description`、`last_update`、`version`、`category`、`checksum`、`icon_key`。
-- `farquer/payloads_ghproxy.json`：只把每条 `url` 改成 jsDelivr，其它字段保持原样。
+- `farquer/payloads_ghproxy.json`：每条 `url` 改用 jsDelivr。顶层 `icons_url` 由 `save_catalog` 指向同次生成的 `farquer/icon-index/` 内容快照（相对清单目录）。提交新快照并保留旧快照，以便缓存的清单继续使用对应图标。
 - `farquer/meta.json`：只放 `asset_pattern`、`extract_file`、`firmware`。
 
 三份目录的 `name` 已由用户改过。`save_catalog` 会保留已有名字，不要改写。
