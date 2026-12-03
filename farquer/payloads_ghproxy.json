@@ -4,16 +4,29 @@
   "payloads": [
     {
       "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.02.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng_v1.02.elf",
+      "filename": "kstuff-ng_v1.03.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng_v1.03.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
       "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
-      "last_update": "2026-12-02",
-      "version": "v1.02",
+      "last_update": "2026-12-03",
+      "version": "v1.03",
       "category": "System & Jailbreak",
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
+    },
+    {
+      "name": "LPZ-Framegen",
+      "filename": "LPZ-Framegen_v1.3.2.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/LPZ-Framegen_v1.3.2.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.2/lpz_framegen.elf",
+      "description": "在已折腾的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
+      "last_update": "2026-12-03",
+      "version": "v1.3.2",
+      "category": "Utilities & Tools",
+      "checksum": "afbe18ac25ed05ead01491ab581f69aac3f25062e577a5dcce81c9fb2135e2af",
+      "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
     },
     {
       "name": "VI-Patch",
@@ -40,19 +53,6 @@
       "category": "Utilities & Tools",
       "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
-    },
-    {
-      "name": "LPZ-Framegen",
-      "filename": "LPZ-Framegen_v1.3.1.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/LPZ-Framegen_v1.3.1.elf",
-      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
-      "description": "在已折腾的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
-      "last_update": "2026-12-02",
-      "version": "v1.3.1",
-      "category": "Utilities & Tools",
-      "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5",
-      "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
     },
     {
       "name": "kraken-mount",
