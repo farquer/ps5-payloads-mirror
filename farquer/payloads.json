@@ -68,6 +68,32 @@
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
     },
     {
+      "name": "ps5-chs-home",
+      "filename": "ps5-chs-home_v0.2.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-chs-home_v0.2.elf",
+      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
+      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.2/ps5-chs-home.elf",
+      "description": "将日版锁区 PS5 的系统语言切换为简体中文，并自动返回主页。",
+      "last_update": "2026-12-02",
+      "version": "v0.2",
+      "category": "Utilities & Tools",
+      "checksum": "9d8440ea778ed14decf66acc3397dfa8b5fbff0f623805903c84e58ced792bc2",
+      "icon_key": "61314096d4b7b9010b86e6b721738ecf327a6c7b4a461edb8d625cfe47fd0c7d"
+    },
+    {
+      "name": "ps5-cht-home",
+      "filename": "ps5-cht-home_v0.2.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-cht-home_v0.2.elf",
+      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
+      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.2/ps5-cht-home.elf",
+      "description": "将日版锁区 PS5 的系统语言切换为繁体中文，并自动返回主页。",
+      "last_update": "2026-12-02",
+      "version": "v0.2",
+      "category": "Utilities & Tools",
+      "checksum": "c9f307604a71461d2319d7e1265939f41ac0315ad0ee0361a1185d05412eb85c",
+      "icon_key": "b7ebc8234662d975023af993ff554af09d35e5091162606eb2f2b3ac039c349c"
+    },
+    {
       "name": "kstuff-1.15-dr",
       "filename": "kstuff-1.15-dr_test6-stable.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-1.15-dr_test6-stable.elf",
@@ -157,6 +183,32 @@
       "category": "Utilities & Tools",
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "icon_key": "7ca6659b5988fb89c4707e05f8e7d128c46c4ef5910da6334d7b38b5de8b90ba"
+    },
+    {
+      "name": "syslang-zh-Hans",
+      "filename": "syslang-zh-Hans_v0.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/syslang-zh-Hans_v0.3.elf",
+      "source": "https://github.com/owendswang/ps5-syslang/releases",
+      "source_direct": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
+      "description": "将 PS5 的 ShellUI 系统语言切换为简体中文。",
+      "last_update": "2026-10-18",
+      "version": "v0.3",
+      "category": "Utilities & Tools",
+      "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
+      "icon_key": "21fb1b14e7a6df5e08f49883d7db026c9c160a0916697c658515b1b13f653bab"
+    },
+    {
+      "name": "syslang-zh-Hant",
+      "filename": "syslang-zh-Hant_v0.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/syslang-zh-Hant_v0.3.elf",
+      "source": "https://github.com/owendswang/ps5-syslang/releases",
+      "source_direct": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hant-v0.3.elf",
+      "description": "将 PS5 的 ShellUI 系统语言切换为繁体中文。",
+      "last_update": "2026-10-18",
+      "version": "v0.3",
+      "category": "Utilities & Tools",
+      "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
+      "icon_key": "23cc440a706d16fc83e0e2cfbcf5a1790bc3915d49a58c87a6adf9d20c3432c7"
     },
     {
       "name": "ps5-account-activator",
