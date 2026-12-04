@@ -1,4 +1,8 @@
 {
+  "VI-Patch": {
+    "asset_pattern": "vi-patch.*\\.elf$",
+    "firmware": "GTA VI v01.002.001 / v01.002.002（PPSA38500）"
+  },
   "kstuff-ng": {
     "asset_pattern": "kstuff\\.elf$",
     "firmware": "1.00–13.60"
@@ -6,10 +10,6 @@
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
     "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
-  },
-  "VI-Patch": {
-    "asset_pattern": "vi-patch.*\\.elf$",
-    "firmware": "GTA VI v01.002.001 / v01.002.002（PPSA38500）"
   },
   "GTAVI-UnlockFPS": {
     "asset_pattern": "GTAVI\\.UnlockFPS.*\\.elf$",
