@@ -1,4 +1,12 @@
 {
+  "OmniPad-CE": {
+    "asset_pattern": "^OmniPad-CE\\.elf$",
+    "firmware": "7.00–13.60"
+  },
+  "PS5-Cleanup": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
+  },
   "VI-Patch": {
     "asset_pattern": "vi-patch.*\\.elf$",
     "firmware": "GTA VI v01.002.001 / v01.002.002（PPSA38500）"
@@ -30,14 +38,6 @@
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",
     "firmware": "<= 13.6"
-  },
-  "OmniPad-CE": {
-    "asset_pattern": "^OmniPad-CE\\.elf$",
-    "firmware": "7.00–13.60"
-  },
-  "PS5-Cleanup": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
   "ZhiThemes": {
     "asset_pattern": "^ZhiThemes\\.elf$",

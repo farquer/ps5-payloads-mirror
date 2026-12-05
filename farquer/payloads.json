@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "OmniPad-CE",
+      "filename": "OmniPad-CE_v1.7.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/OmniPad-CE_v1.7.3.elf",
+      "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
+      "source_direct": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.3/OmniPad-CE.elf",
+      "description": "让第三方手柄通过 USB、2.4 GHz 接收器或 USB 蓝牙适配器在已折腾 PS5 上模拟 DualSense，供 2 至 4 号玩家使用。",
+      "last_update": "2026-12-05",
+      "version": "v1.7.3",
+      "category": "Utilities & Tools",
+      "checksum": "05dc69c9047d2fe916aba72d390cdb7a4eebd392f819d1e2d9ea88f2bfac0ab0",
+      "icon_key": "32601a77434e81ddbb716bda7e0fb6ea5449ffd814bc377a0d24c914ec522079"
+    },
+    {
+      "name": "PS5-Cleanup",
+      "filename": "PS5-Cleanup_v1.5.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PS5-Cleanup_v1.5.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
+      "last_update": "2026-12-05",
+      "version": "v1.5",
+      "category": "Utilities & Tools",
+      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
+      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
+    },
+    {
       "name": "VI-Patch",
       "filename": "VI-Patch_v1.9.4.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.9.4.elf",
@@ -105,32 +131,6 @@
       "category": "System & Jailbreak",
       "checksum": "3e2d7b1b9eebc7fc8ee41f52c123037a26d37e9096a84188a9cc1a1fb51a2079",
       "icon_key": "f15706fd4f64ec720b22e7a6b6a52f2b5a553e6a18262c7f8109e6c8cfa4c194"
-    },
-    {
-      "name": "OmniPad-CE",
-      "filename": "OmniPad-CE_v1.7.2.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/OmniPad-CE_v1.7.2.elf",
-      "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
-      "source_direct": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.2/OmniPad-CE.elf",
-      "description": "让第三方手柄通过 USB、2.4 GHz 接收器或 USB 蓝牙适配器在已折腾 PS5 上模拟 DualSense，供 2 至 4 号玩家使用。",
-      "last_update": "2026-11-29",
-      "version": "v1.7.2",
-      "category": "Utilities & Tools",
-      "checksum": "27e272bd42844652a2ded2e3252422a2e802c98313509805da41e6929dd90fc2",
-      "icon_key": "32601a77434e81ddbb716bda7e0fb6ea5449ffd814bc377a0d24c914ec522079"
-    },
-    {
-      "name": "PS5-Cleanup",
-      "filename": "PS5-Cleanup_v1.4.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PS5-Cleanup_v1.4.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
-      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
-      "last_update": "2026-11-28",
-      "version": "v1.4",
-      "category": "Utilities & Tools",
-      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
       "name": "ZhiThemes",
