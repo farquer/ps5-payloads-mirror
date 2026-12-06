@@ -4,6 +4,14 @@
     "extract_file": "PPSA47989/payloads/prospero_sunshine.elf",
     "firmware": "需 ELF 加载器；上游已测试 13.00、10.20"
   },
+  "ViceTuner": {
+    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
+  },
+  "HearBridge-PS5": {
+    "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
+    "firmware": "已折腾 PS5；具体固件版本未声明"
+  },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
     "firmware": "7.00–13.60"
@@ -19,10 +27,6 @@
   "kstuff-ng": {
     "asset_pattern": "kstuff\\.elf$",
     "firmware": "1.00–13.60"
-  },
-  "ViceTuner": {
-    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
-    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
@@ -47,10 +51,6 @@
   "ZhiThemes": {
     "asset_pattern": "^ZhiThemes\\.elf$",
     "firmware": "4.03、6.02、7.00、9.00–13.60"
-  },
-  "HearBridge-PS5": {
-    "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
-    "firmware": "已折腾 PS5；具体固件版本未声明"
   },
   "TITAN-CORE": {
     "asset_pattern": "\\.elf$",

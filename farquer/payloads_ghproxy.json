@@ -16,6 +16,32 @@
       "icon_key": "5b5fd0ea6eb9be2bf8ef78a2db50fdee8d89bc5e7f5b3cdf8d0c13cc681f37fd"
     },
     {
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.1.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.1.0.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
+      "last_update": "2026-12-06",
+      "version": "v2.1.0",
+      "category": "Utilities & Tools",
+      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-PS5_v1.4.4.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HearBridge-PS5_v1.4.4.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+      "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
+      "last_update": "2026-12-06",
+      "version": "v1.4.4",
+      "category": "Utilities & Tools",
+      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
+      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
+    },
+    {
       "name": "OmniPad-CE",
       "filename": "OmniPad-CE_v1.7.3.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/OmniPad-CE_v1.7.3.elf",
@@ -66,19 +92,6 @@
       "category": "System & Jailbreak",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.0.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.0.0.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
-      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
-      "last_update": "2026-12-04",
-      "version": "v2.0.0",
-      "category": "Utilities & Tools",
-      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "LPZ-Framegen",
@@ -157,19 +170,6 @@
       "category": "Utilities & Tools",
       "checksum": "9b10d1cd2e5f2dcdce482790fa3e9bdd0fcd7797ca6550683439db64c61209c1",
       "icon_key": "93b2cb5a7cf0297c66ffa3d9ea02b9156712ee2f0b7f684b7a93225b884bd2e4"
-    },
-    {
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-PS5_v1.4.3.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HearBridge-PS5_v1.4.3.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
-      "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
-      "last_update": "2026-11-19",
-      "version": "v1.4.3",
-      "category": "Utilities & Tools",
-      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
-      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
     },
     {
       "name": "TITAN-CORE",
