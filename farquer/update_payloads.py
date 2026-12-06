@@ -403,6 +403,9 @@ def update_payloads(target_name=None):
         def score_asset(name):
             name_lower = name.lower()
             
+            if asset_pattern and not re.search(asset_pattern, name, re.IGNORECASE):
+                return -1
+
             # If we already have extract_file, we might be looking for a zip
             if has_extract and name.endswith(".zip"):
                 return 20
@@ -411,8 +414,6 @@ def update_payloads(target_name=None):
                 if not name.endswith(preferred_ext):
                     return -1
             
-            if asset_pattern and not re.search(asset_pattern, name, re.IGNORECASE):
-                return -1
             
             score = 0
             if name.endswith(preferred_ext):

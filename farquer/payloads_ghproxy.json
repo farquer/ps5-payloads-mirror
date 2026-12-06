@@ -1,7 +1,20 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/5c62eacb9d13d10686cf0ba1cd603da2098d3ae6a19fe0405d82ca955cb6decf.json",
+  "icons_url": "icon-index/83d5b68099fef45f38e0ce46c139cfd0938e11b9c2b496d93d31d5725a7cb1c0.json",
   "payloads": [
+    {
+      "name": "ProsperoSunshine",
+      "filename": "ProsperoSunshine_v0.8.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ProsperoSunshine_v0.8.1.elf",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "source_direct": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip",
+      "description": "将 PS5 画面和游戏音频串流至局域网内的 Moonlight 客户端，并接收客户端的手柄输入。",
+      "last_update": "2026-12-06",
+      "version": "v0.8.1",
+      "category": "Utilities & Tools",
+      "checksum": "aa776c051fe7b3a6b578ef8cfa6ca4ae3746000fa0933e463d158eba93518b02",
+      "icon_key": "5b5fd0ea6eb9be2bf8ef78a2db50fdee8d89bc5e7f5b3cdf8d0c13cc681f37fd"
+    },
     {
       "name": "OmniPad-CE",
       "filename": "OmniPad-CE_v1.7.3.elf",
@@ -144,6 +157,19 @@
       "category": "Utilities & Tools",
       "checksum": "9b10d1cd2e5f2dcdce482790fa3e9bdd0fcd7797ca6550683439db64c61209c1",
       "icon_key": "93b2cb5a7cf0297c66ffa3d9ea02b9156712ee2f0b7f684b7a93225b884bd2e4"
+    },
+    {
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-PS5_v1.4.3.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HearBridge-PS5_v1.4.3.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
+      "last_update": "2026-11-19",
+      "version": "v1.4.3",
+      "category": "Utilities & Tools",
+      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
+      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
     },
     {
       "name": "TITAN-CORE",

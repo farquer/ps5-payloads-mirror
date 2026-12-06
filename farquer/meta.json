@@ -1,4 +1,9 @@
 {
+  "ProsperoSunshine": {
+    "asset_pattern": "^PPSA47989\\.zip$",
+    "extract_file": "PPSA47989/payloads/prospero_sunshine.elf",
+    "firmware": "需 ELF 加载器；上游已测试 13.00、10.20"
+  },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
     "firmware": "7.00–13.60"
@@ -42,6 +47,10 @@
   "ZhiThemes": {
     "asset_pattern": "^ZhiThemes\\.elf$",
     "firmware": "4.03、6.02、7.00、9.00–13.60"
+  },
+  "HearBridge-PS5": {
+    "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
+    "firmware": "已折腾 PS5；具体固件版本未声明"
   },
   "TITAN-CORE": {
     "asset_pattern": "\\.elf$",
