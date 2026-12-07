@@ -12,6 +12,10 @@
     "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
     "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
+  "PS5-Cleanup": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
@@ -23,10 +27,6 @@
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
     "firmware": "7.00–13.60"
-  },
-  "PS5-Cleanup": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
   "kstuff-ng": {
     "asset_pattern": "kstuff\\.elf$",
