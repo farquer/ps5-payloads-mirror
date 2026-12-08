@@ -16,6 +16,19 @@
       "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
     },
     {
+      "name": "PS5-LiteJB",
+      "filename": "PS5-LiteJB_v1.0.2.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PS5-LiteJB_v1.0.2.elf",
+      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
+      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.2/PS5_LiteJB_v1.0.2.elf",
+      "description": "离线自动运行 WebKit 漏洞，并加载精简的 ELF payload 链。",
+      "last_update": "2026-12-08",
+      "version": "v1.0.2",
+      "category": "System & Jailbreak",
+      "checksum": "ca213ba9c91b85e3db0cc7a7e4779af5738afeede08e2008d22fe5a494fa1bba",
+      "icon_key": "51cdbb916a419c46e885f630b1b513d79d421a3aaf91076dc68735e43ecd4685"
+    },
+    {
       "name": "ProsperoSunshine",
       "filename": "ProsperoSunshine_v0.8.2.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ProsperoSunshine_v0.8.2.elf",
@@ -53,19 +66,6 @@
       "category": "Utilities & Tools",
       "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
-    },
-    {
-      "name": "PS5-LiteJB",
-      "filename": "PS5-LiteJB_v1.0.1.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PS5-LiteJB_v1.0.1.elf",
-      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
-      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.1/PS5_LiteJB_v1.0.1.elf",
-      "description": "离线自动运行 WebKit 漏洞，并加载精简的 ELF payload 链。",
-      "last_update": "2026-12-07",
-      "version": "v1.0.1",
-      "category": "System & Jailbreak",
-      "checksum": "5f85bd180c21fe808ba6c0c2315006a93019bdc927f9d977cd45ce3c2ed3db6d",
-      "icon_key": "51cdbb916a419c46e885f630b1b513d79d421a3aaf91076dc68735e43ecd4685"
     },
     {
       "name": "HearBridge-PS5",
