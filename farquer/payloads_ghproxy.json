@@ -4,15 +4,15 @@
   "payloads": [
     {
       "name": "LPZ-Framegen",
-      "filename": "LPZ-Framegen_v1.3.5.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/LPZ-Framegen_v1.3.5.elf",
+      "filename": "LPZ-Framegen_v1.3.6.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/LPZ-Framegen_v1.3.6.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
       "description": "在已折腾的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
-      "last_update": "2026-12-07",
-      "version": "v1.3.5",
+      "last_update": "2026-12-08",
+      "version": "v1.3.6",
       "category": "Utilities & Tools",
-      "checksum": "ef7e82cfd308cb46c58ec71bcfb7a8aa98c257392b0a438bc64c92999ccbfcaa",
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
       "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
     },
     {
