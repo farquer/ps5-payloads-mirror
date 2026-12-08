@@ -16,6 +16,10 @@
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
+  "PS5-LiteJB": {
+    "asset_pattern": "^PS5_LiteJB_.*\\.elf$",
+    "firmware": "3.00–13.60"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"

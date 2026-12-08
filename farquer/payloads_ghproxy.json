@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/83d5b68099fef45f38e0ce46c139cfd0938e11b9c2b496d93d31d5725a7cb1c0.json",
+  "icons_url": "icon-index/adc80ab8088fa39a0e690e83371ccb2a88a62edd7333a923637e547d9814a52e.json",
   "payloads": [
     {
       "name": "LPZ-Framegen",
@@ -53,6 +53,19 @@
       "category": "Utilities & Tools",
       "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
+    },
+    {
+      "name": "PS5-LiteJB",
+      "filename": "PS5-LiteJB_v1.0.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-LiteJB_v1.0.1.elf",
+      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
+      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.1/PS5_LiteJB_v1.0.1.elf",
+      "description": "离线自动运行 WebKit 漏洞，并加载精简的 ELF payload 链。",
+      "last_update": "2026-12-07",
+      "version": "v1.0.1",
+      "category": "System & Jailbreak",
+      "checksum": "5f85bd180c21fe808ba6c0c2315006a93019bdc927f9d977cd45ce3c2ed3db6d",
+      "icon_key": "51cdbb916a419c46e885f630b1b513d79d421a3aaf91076dc68735e43ecd4685"
     },
     {
       "name": "HearBridge-PS5",
