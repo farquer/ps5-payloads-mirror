@@ -32,10 +32,6 @@
     "asset_pattern": "^OmniPad-CE\\.elf$",
     "firmware": "7.00–13.60"
   },
-  "Alembic": {
-    "asset_pattern": "^alembic\\-v[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "未声明"
-  },
   "kstuff-ng": {
     "asset_pattern": "kstuff\\.elf$",
     "firmware": "1.00–13.60"
@@ -52,10 +48,6 @@
     "asset_pattern": "^ps5\\-cht\\-home\\.elf$",
     "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
   },
-  "PS5-Tailscale": {
-    "asset_pattern": "^tailscale\\-[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "13.42 已测试（elfldr 0.26）"
-  },
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",
     "firmware": "<= 13.6"
@@ -64,73 +56,17 @@
     "asset_pattern": "^ZhiThemes\\.elf$",
     "firmware": "4.03、6.02、7.00、9.00–13.60"
   },
-  "Orbit-Store": {
-    "asset_pattern": "^orbit_store\\.elf$",
-    "firmware": "具体版本未声明"
-  },
   "TITAN-CORE": {
     "asset_pattern": "\\.elf$",
     "firmware": "未声明"
-  },
-  "Remote-Play-Unlock": {
-    "asset_pattern": "^remoteplay_unlock\\.elf$",
-    "firmware": "本次发布说明确认新增 12.40 支持"
-  },
-  "ProsperoMgr": {
-    "asset_pattern": "^ProsperoMgr\\.elf$",
-    "firmware": "需兼容的 ELF 加载器，具体版本未声明"
-  },
-  "PatchDL": {
-    "asset_pattern": "^patchdl_[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "1.00–13.60，11.60 和 13.60 已测试"
   },
   "PS5-TabShifter": {
     "asset_pattern": "^TabShifter\\.elf$",
     "firmware": "5.00–13.60"
   },
-  "FPS-Monitor": {
-    "asset_pattern": "^fps\\-monitor\\-[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "13.60 已测试主屏快捷入口"
-  },
-  "DriveHop": {
-    "asset_pattern": "^DriveHop\\-Installer\\-v[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "未声明"
-  },
-  "Ghostcontrol": {
-    "asset_pattern": "^GhosttoothAPI\\.elf$",
-    "firmware": "上游在 13.x 测试"
-  },
-  "Hush": {
-    "asset_pattern": "^hush\\.elf$",
-    "firmware": "13.60 已测试，7.61、13.20、13.40 有用户报告"
-  },
-  "Blackwire-SMB": {
-    "asset_pattern": "^Blackwire\\.elf$",
-    "firmware": "仅 13.00 系列经过上游实机验证"
-  },
-  "PS5-Library": {
-    "asset_pattern": "^ps5\\-library\\.elf$",
-    "firmware": "13.60 已测试"
-  },
-  "PS5Diag": {
-    "asset_pattern": "^ps5diag\\.elf$",
-    "firmware": "v1.0.1 待实机确认，旧版 v0.5 已在 13.60 运行"
-  },
   "PlayTime": {
     "asset_pattern": "PlayTime.*\\.elf$",
     "firmware": "随 loader 支持的全部固件"
-  },
-  "PS5-DualSense-Deadzone-13.60": {
-    "asset_pattern": "^ps5\\-dualsense\\-deadzone\\.elf$",
-    "firmware": "仅限 13.60 版"
-  },
-  "ps5-signal": {
-    "asset_pattern": "^ps5\\-signal\\.elf$",
-    "firmware": "9.00 及以上，13.60 Pro 已测试"
-  },
-  "Spotless": {
-    "asset_pattern": "^Spotless\\.elf$",
-    "firmware": "上游已测试 13.00，搭配 Spotify 01.017.000"
   },
   "syslang-zh-Hans": {
     "asset_pattern": "^syslang\\-zh\\-Hans-v[0-9][0-9A-Za-z.+-]*\\.elf$",
@@ -147,18 +83,6 @@
   "any-pad": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.01 已测试"
-  },
-  "ProsperoGallery": {
-    "asset_pattern": "^prospero\\-gallery\\.elf$",
-    "firmware": "13.60 已测试"
-  },
-  "OmniPad-PS5": {
-    "asset_pattern": "^OmniPad\\-PS5\\-[0-9]+(?:\\.[0-9]+)+(?:[-.](?:alpha|beta|rc)[0-9.-]*)?\\.elf$",
-    "firmware": "7.00–13.60"
-  },
-  "PS5-Game-Compressor": {
-    "asset_pattern": "^game\\-compressor\\.elf$",
-    "firmware": "13.60 已测试"
   },
   "ps5-account-tools": {
     "asset_pattern": "ps5-account-tools.*\\.elf$",
