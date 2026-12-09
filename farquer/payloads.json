@@ -16,6 +16,19 @@
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.2.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.2.0.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
+      "last_update": "2026-12-09",
+      "version": "v2.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
       "name": "LPZ-Framegen",
       "filename": "LPZ-Framegen_v1.3.6.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/LPZ-Framegen_v1.3.6.elf",
@@ -53,19 +66,6 @@
       "category": "Utilities & Tools",
       "checksum": "f772ca01063c730a70f99f150eb0d46e3ca2fb6377a3ef8000824462b0dbecbd",
       "icon_key": "5b5fd0ea6eb9be2bf8ef78a2db50fdee8d89bc5e7f5b3cdf8d0c13cc681f37fd"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.1.1.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.1.1.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
-      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
-      "last_update": "2026-12-07",
-      "version": "v2.1.1",
-      "category": "Utilities & Tools",
-      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "HearBridge-PS5",

@@ -3,6 +3,10 @@
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
   },
+  "ViceTuner": {
+    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
+  },
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
     "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
@@ -15,10 +19,6 @@
     "asset_pattern": "^PPSA47989\\.zip$",
     "extract_file": "PPSA47989/payloads/prospero_sunshine.elf",
     "firmware": "需 ELF 加载器；上游已测试 13.00、10.20"
-  },
-  "ViceTuner": {
-    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
-    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
