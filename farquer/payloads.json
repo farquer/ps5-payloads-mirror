@@ -42,6 +42,19 @@
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
+      "name": "nexHEN",
+      "filename": "nexHEN_v1.05.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/nexHEN_v1.05.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
+      "category": "System & Jailbreak",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
+    },
+    {
       "name": "LPZ-Framegen",
       "filename": "LPZ-Framegen_v1.3.6.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/LPZ-Framegen_v1.3.6.elf",

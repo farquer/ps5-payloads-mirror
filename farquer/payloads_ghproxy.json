@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/adc80ab8088fa39a0e690e83371ccb2a88a62edd7333a923637e547d9814a52e.json",
+  "icons_url": "icon-index/0c5318d1b4792b34c03cb4674efb49f95d29e5f68533cee20025131670aa05a1.json",
   "payloads": [
     {
       "name": "OmniPad-CE",
@@ -40,6 +40,19 @@
       "category": "Utilities & Tools",
       "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
+      "name": "nexHEN",
+      "filename": "nexHEN_v1.05.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v1.05.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
+      "category": "System & Jailbreak",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
     },
     {
       "name": "LPZ-Framegen",
