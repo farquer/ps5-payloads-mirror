@@ -3,6 +3,19 @@
   "icons_url": "icon-index/adc80ab8088fa39a0e690e83371ccb2a88a62edd7333a923637e547d9814a52e.json",
   "payloads": [
     {
+      "name": "OmniPad-CE",
+      "filename": "OmniPad-CE_v1.7.4.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/OmniPad-CE_v1.7.4.elf",
+      "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
+      "source_direct": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.4/OmniPad-CE.elf",
+      "description": "让第三方手柄通过 USB、2.4 GHz 接收器或 USB 蓝牙适配器在已折腾 PS5 上模拟 DualSense，供 2 至 4 号玩家使用。",
+      "last_update": "2026-12-10",
+      "version": "v1.7.4",
+      "category": "Utilities & Tools",
+      "checksum": "cb356e67edaa337c5c3e334afa4a2d359b148f2f7df9a959baebf042f30c1c58",
+      "icon_key": "32601a77434e81ddbb716bda7e0fb6ea5449ffd814bc377a0d24c914ec522079"
+    },
+    {
       "name": "PS5-Cleanup",
       "filename": "PS5-Cleanup_v1.7.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-Cleanup_v1.7.elf",
@@ -92,19 +105,6 @@
       "category": "Utilities & Tools",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
-    },
-    {
-      "name": "OmniPad-CE",
-      "filename": "OmniPad-CE_v1.7.3.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/OmniPad-CE_v1.7.3.elf",
-      "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
-      "source_direct": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.3/OmniPad-CE.elf",
-      "description": "让第三方手柄通过 USB、2.4 GHz 接收器或 USB 蓝牙适配器在已折腾 PS5 上模拟 DualSense，供 2 至 4 号玩家使用。",
-      "last_update": "2026-12-05",
-      "version": "v1.7.3",
-      "category": "Utilities & Tools",
-      "checksum": "05dc69c9047d2fe916aba72d390cdb7a4eebd392f819d1e2d9ea88f2bfac0ab0",
-      "icon_key": "32601a77434e81ddbb716bda7e0fb6ea5449ffd814bc377a0d24c914ec522079"
     },
     {
       "name": "kstuff-ng",
