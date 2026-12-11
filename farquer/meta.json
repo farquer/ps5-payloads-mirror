@@ -1,4 +1,8 @@
 {
+  "ps5-ai-agent": {
+    "asset_pattern": "^ps5-ai-agent\\.elf$",
+    "firmware": "未声明兼容范围；13.60 待真机验证"
+  },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
     "firmware": "7.00–13.60"
