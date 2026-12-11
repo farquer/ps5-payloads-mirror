@@ -4,15 +4,15 @@
   "payloads": [
     {
       "name": "ps5-ai-agent",
-      "filename": "ps5-ai-agent_v0.2.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-ai-agent_v0.2.0.elf",
+      "filename": "ps5-ai-agent_v0.3.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-ai-agent_v0.3.1.elf",
       "source": "https://github.com/farquer/ps5-ai-agent/releases",
-      "source_direct": "https://github.com/farquer/ps5-ai-agent/releases/download/v0.2.0/ps5-ai-agent.elf",
+      "source_direct": "https://github.com/farquer/ps5-ai-agent/releases/download/v0.3.1/ps5-ai-agent.elf",
       "description": "在 PS5 浏览器中用 AI 辅助编辑 UTF-8 文本，预览修改并确认后下载副本。",
       "last_update": "2026-12-11",
-      "version": "v0.2.0",
+      "version": "v0.3.1",
       "category": "Utilities & Tools",
-      "checksum": "308773083dbf72e5946472b67fdfe2cd0d8973fab66d50e832a5338aa4643ba5",
+      "checksum": "6b8ada2278200e7cffcabf40eb7092f1b46d3f1eec273ec1befe66a52d45c35d",
       "icon_key": "e2a8687e201343ad33259a5718b7483b20b06bfbdab9ec1ae1ed060655ba44d5"
     },
     {
