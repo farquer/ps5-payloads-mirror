@@ -1,20 +1,7 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/93f9ab6a4e07007dba8776e0c87726ee0ed8d3af27a35d0f1efc2ce918246be4.json",
+  "icons_url": "icon-index/0c5318d1b4792b34c03cb4674efb49f95d29e5f68533cee20025131670aa05a1.json",
   "payloads": [
-    {
-      "name": "ps5-ai-agent",
-      "filename": "ps5-ai-agent_v0.5.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-ai-agent_v0.5.0.elf",
-      "source": "https://github.com/farquer/ps5-ai-agent/releases",
-      "source_direct": "https://github.com/farquer/ps5-ai-agent/releases/download/v0.5.0/ps5-ai-agent.elf",
-      "description": "在 PS5 浏览器中用 AI 辅助编辑 UTF-8 文本，预览修改并确认后下载副本。",
-      "last_update": "2026-12-12",
-      "version": "v0.5.0",
-      "category": "Utilities & Tools",
-      "checksum": "5d44f81fbde9f5537d9df7c3ab2f2df0c3708b1140052c79b3ab6f4de418c1fd",
-      "icon_key": "e2a8687e201343ad33259a5718b7483b20b06bfbdab9ec1ae1ed060655ba44d5"
-    },
     {
       "name": "HearBridge-PS5",
       "filename": "HearBridge-PS5_v1.5.0.elf",

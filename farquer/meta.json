@@ -1,8 +1,4 @@
 {
-  "ps5-ai-agent": {
-    "asset_pattern": "^ps5-ai-agent\\.elf$",
-    "firmware": "未声明兼容范围；13.60 待真机验证"
-  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
