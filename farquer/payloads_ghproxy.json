@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/0c5318d1b4792b34c03cb4674efb49f95d29e5f68533cee20025131670aa05a1.json",
+  "icons_url": "icon-index/2bc15917f49122b4dcf7273513fe45b0ccb515d6722defd3ef3f9ad6ef91a5e7.json",
   "payloads": [
     {
       "name": "ViceTuner",
@@ -248,6 +248,19 @@
       "category": "Utilities & Tools",
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "icon_key": "5f8b808e97ef1a26d448d6a8c07db679967a05a91ae609676f4e2c7edd0c77cb"
+    },
+    {
+      "name": "HomeHider",
+      "filename": "HomeHider_RELEASE-V2.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HomeHider_RELEASE-V2.1.elf",
+      "source": "https://github.com/Euphoric-Dev/HomeHider/releases",
+      "source_direct": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
+      "description": "整理 PS5 主屏幕，支持隐藏或重排图块、创建游戏文件夹、自定义图标和使用视频壁纸。",
+      "last_update": "2026-10-28",
+      "version": "RELEASE-V2.1",
+      "category": "Utilities & Tools",
+      "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
+      "icon_key": "b9606b6ccb32ba4e9cde76f3ea49458163743c1c34949d361a098c52ff337fc1"
     },
     {
       "name": "PlayTime",

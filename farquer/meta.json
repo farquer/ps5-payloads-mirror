@@ -76,6 +76,10 @@
     "asset_pattern": "^TabShifter\\.elf$",
     "firmware": "5.00–13.60"
   },
+  "HomeHider": {
+    "asset_pattern": "^HomeHider\\.elf$",
+    "firmware": "4.51 已测试"
+  },
   "PlayTime": {
     "asset_pattern": "PlayTime.*\\.elf$",
     "firmware": "随 loader 支持的全部固件"
