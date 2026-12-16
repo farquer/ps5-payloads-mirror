@@ -32,14 +32,6 @@
     "asset_pattern": "^PS5_LiteJB_.*\\.elf$",
     "firmware": "3.00–13.60"
   },
-  "syslang-zh-Hans": {
-    "asset_pattern": "^syslang\\-zh\\-Hans-v[0-9][0-9A-Za-z.+-]*\\.elf$",
-    "firmware": "已在 4.03、12.20、13.60 测试"
-  },
-  "syslang-zh-Hant": {
-    "asset_pattern": "^syslang\\-zh\\-Hant-v[0-9][0-9A-Za-z.+-]*\\.elf$",
-    "firmware": "已在 4.03、12.20、13.60 测试"
-  },
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
     "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
@@ -83,6 +75,14 @@
   "PlayTime": {
     "asset_pattern": "PlayTime.*\\.elf$",
     "firmware": "随 loader 支持的全部固件"
+  },
+  "syslang-zh-Hans": {
+    "asset_pattern": "^syslang\\-zh\\-Hans-v[0-9][0-9A-Za-z.+-]*\\.elf$",
+    "firmware": "已在 4.03、12.20、13.60 测试"
+  },
+  "syslang-zh-Hant": {
+    "asset_pattern": "^syslang\\-zh\\-Hant-v[0-9][0-9A-Za-z.+-]*\\.elf$",
+    "firmware": "已在 4.03、12.20、13.60 测试"
   },
   "ps5-account-activator": {
     "asset_pattern": "AIO-Activator.*\\.elf$",
