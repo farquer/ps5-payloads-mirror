@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "LPZ-Framegen",
+      "filename": "LPZ-Framegen_v2.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/LPZ-Framegen_v2.0.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "description": "在已折腾的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
+      "last_update": "2026-12-16",
+      "version": "v2.0",
+      "category": "Utilities & Tools",
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
+      "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
+    },
+    {
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.05.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.05.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
+      "last_update": "2026-12-16",
+      "version": "v1.05",
+      "category": "System & Jailbreak",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
+    },
+    {
       "name": "ViceTuner",
       "filename": "ViceTuner_v2.3.2.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.3.2.elf",
@@ -107,19 +133,6 @@
       "icon_key": "51cdbb916a419c46e885f630b1b513d79d421a3aaf91076dc68735e43ecd4685"
     },
     {
-      "name": "LPZ-Framegen",
-      "filename": "LPZ-Framegen_v1.3.6.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/LPZ-Framegen_v1.3.6.elf",
-      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
-      "description": "在已折腾的 Base PS5 上给锁定 30 帧的游戏插入生成帧，让画面输出 60 帧。",
-      "last_update": "2026-12-08",
-      "version": "v1.3.6",
-      "category": "Utilities & Tools",
-      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
-      "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
-    },
-    {
       "name": "VI-Patch",
       "filename": "VI-Patch_v1.9.5.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/VI-Patch_v1.9.5.elf",
@@ -131,19 +144,6 @@
       "category": "Utilities & Tools",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
-    },
-    {
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.04.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
-      "last_update": "2026-12-04",
-      "version": "v1.04",
-      "category": "System & Jailbreak",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
     },
     {
       "name": "ps5-chs-home",
