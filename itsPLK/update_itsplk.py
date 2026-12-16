@@ -1,11 +1,15 @@
-"""Mirror the itsPLK catalog through jsDelivr and refresh its README table."""
+"""Use itsPLK for catalog membership and project releases for the binaries."""
 import base64
+import hashlib
+import io
 import json
 import os
 import re
 import sys
 import urllib.parse
 import urllib.request
+import zipfile
+from http.client import HTTPException
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -13,6 +17,7 @@ if ROOT.name in ("farquer", "itsPLK"):
     ROOT = ROOT.parent
 sys.path.insert(0, str(ROOT))
 from catalog import atomic_json, catalog_name, proxy_catalog
+from farquer.update_payloads import get_latest_release, github_latest_from_pages
 
 UPSTREAM_V2 = "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/payloads_v2.json"
 UPSTREAM_ICONS = "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/icons.json"
@@ -25,7 +30,6 @@ README = ROOT / "README.md"
 _slug = os.environ.get("GITHUB_REPOSITORY", "farquer/ps5-payloads-mirror")
 MIRROR_OWNER, MIRROR_REPO = _slug.split("/", 1)
 ELF_RAW = f"https://raw.githubusercontent.com/{MIRROR_OWNER}/{MIRROR_REPO}/main/itsPLK/elf"
-RELEASE_URL = re.compile(r"https://github\.com/itsPLK/ps5-payloads-mirror/releases/download/[^/?#]+/[^/?#]+")
 ASSET_HOSTS = {"github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"}
 MAX_ELF = 95_000_000
 MAX_BYTES = 8_000_000
@@ -131,7 +135,7 @@ def github_repo(source):
     if source.startswith("https://cdn.jsdelivr.net/gh/"):
         return None
     match = re.match(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)(?:/|$)", source)
-    if not match:
+    if not match or any(part in (".", "..") for part in match.groups()):
         return None
     return match.group(1), match.group(2)
 
@@ -361,8 +365,8 @@ def load_payloads(path):
 def sync_catalog(previous, current, elf_dir):
     """Match ghproxy to the current catalog and drop ELF files it no longer names.
 
-    A replaced or removed payload keeps its previous file only when the new file
-    is not on disk, so a failed download does not publish a missing URL.
+    A failed lookup or download leaves a name-only entry. Keep its last
+    installed release if possible; never publish an unavailable new item.
     """
     previous_by_name = {}
     for item in previous:
@@ -372,16 +376,14 @@ def sync_catalog(previous, current, elf_dir):
     synced = []
     for item in current:
         filename = item.get("filename")
-        if not filename or (elf_dir / filename).is_file():
+        if filename and (elf_dir / filename).is_file():
             synced.append(item)
             continue
         old = previous_by_name.get(item.get("name"))
         old_filename = old.get("filename") if isinstance(old, dict) else None
-        if old_filename and old_filename != filename and (elf_dir / old_filename).is_file():
-            print(f"  Keep {old_filename}: {filename} is not available")
+        if old_filename and (elf_dir / old_filename).is_file():
+            print(f"  Keep {old_filename}")
             synced.append(old)
-        else:
-            synced.append(item)
     keep = {item.get("filename") for item in synced if item.get("filename")}
     if elf_dir.exists():
         for path in elf_dir.iterdir():
@@ -391,27 +393,122 @@ def sync_catalog(previous, current, elf_dir):
     return synced
 
 
-def download_elf(url, filename):
-    if not RELEASE_URL.fullmatch(url):
-        print(f"  Skip {filename}: not an itsPLK release asset")
-        return False
-    ELF_DIR.mkdir(parents=True, exist_ok=True)
-    dest = ELF_DIR / filename
-    if dest.exists() and dest.stat().st_size > 0:
-        return True
+def project_release(owner, repo):
+    # GitHub Actions supplies a token for gh. The page lookup also handles
+    # repositories with only pre-releases and local runs without gh.
+    if os.environ.get("GITHUB_TOKEN"):
+        release = get_latest_release("github.com", owner, repo)
+        if release:
+            return release
+    return github_latest_from_pages(owner, repo)
+
+
+def select_asset(item, release):
+    pattern = item.get("asset_pattern")
+    extensions = (".zip",) if item.get("extract_file") else (".elf", ".bin")
+    candidates = [
+        asset for asset in release["assets"]
+        if asset["name"].lower().endswith(extensions)
+        and (not pattern or re.search(pattern, asset["name"], re.I))
+    ]
+    if len(candidates) > 1:
+        for hint in ("ps5", item["name"].lower(), ".elf"):
+            matching = [a for a in candidates if hint in a["name"].lower()]
+            if matching:
+                candidates = matching
+        exact = [a for a in candidates if Path(a["name"]).stem.lower() == item["name"].lower()]
+        if exact:
+            candidates = exact
+    if len(candidates) != 1:
+        raise ValueError(f"expected one release asset, found {len(candidates)}")
+    return candidates[0]
+
+
+def project_asset_url(repo, release, asset):
+    # GitHub can return a renamed repository's canonical release page.
+    canonical = github_repo(release.get("html_url")) or repo
+    if "/".join(canonical).lower() == "itsplk/ps5-payloads-mirror":
+        raise ValueError("unexpected mirror release")
+    url = asset["browser_download_url"]
+    parsed = urllib.parse.urlsplit(url)
+    prefix = f"/{canonical[0]}/{canonical[1]}/releases/download/"
+    path = urllib.parse.unquote(parsed.path)
+    if (parsed.scheme != "https" or parsed.netloc != "github.com" or parsed.query or parsed.fragment
+            or "/" in asset["name"] or path[:len(prefix)].lower() != prefix.lower()
+            or path[len(prefix):] != f"{release['tag_name']}/{asset['name']}"):
+        raise ValueError("asset does not belong to the project release")
+    return url
+
+
+def fetch_asset(url):
     opener = urllib.request.build_opener(AssetRedirect)
     request = urllib.request.Request(url, headers={"User-Agent": "ps5-payloads-mirror"})
-    try:
-        with opener.open(request, timeout=60) as response:
-            data = response.read(MAX_ELF + 1)
-    except Exception as exc:
-        print(f"  Download failed {filename}: {exc}")
-        return False
+    with opener.open(request, timeout=60) as response:
+        data = response.read(MAX_ELF + 1)
     if len(data) > MAX_ELF:
-        print(f"  Skip {filename}: larger than 95MB")
-        return False
-    dest.write_bytes(data)
-    return True
+        raise ValueError("release asset larger than 95 MB")
+    return data
+
+
+def extract_elf(data, member):
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        matches = []
+        for info in archive.infolist():
+            name = info.filename if "/" in member else Path(info.filename).name
+            if not info.is_dir() and name.lower() == member.lower():
+                matches.append(info)
+        if len(matches) != 1 or matches[0].file_size > MAX_ELF:
+            raise ValueError("missing, ambiguous or oversized archive member")
+        return archive.read(matches[0])
+
+
+def install_elf(dest, url, digest, member):
+    # A GitHub digest identifies the release asset, which may be an archive.
+    local = dest.read_bytes() if dest.is_file() else None
+    if not member and digest and local and local.startswith(b"\x7fELF"):
+        checksum = hashlib.sha256(local).hexdigest()
+        if digest == f"sha256:{checksum}":
+            return checksum
+    data = fetch_asset(url)
+    checksum = hashlib.sha256(data).hexdigest()
+    if digest and digest != f"sha256:{checksum}":
+        raise ValueError("release asset checksum mismatch")
+    if member:
+        data = extract_elf(data, member)
+        checksum = hashlib.sha256(data).hexdigest()
+    if not data.startswith(b"\x7fELF"):
+        raise ValueError("invalid ELF header")
+    if data != local:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        temp = dest.with_suffix(".tmp")
+        temp.write_bytes(data)
+        temp.replace(dest)
+    return checksum
+
+
+def mirror_project(item):
+    repo = github_repo(direct_url(item.get("source")))
+    if not repo or "/".join(repo).lower() == "itsplk/ps5-payloads-mirror":
+        raise ValueError("missing original GitHub project")
+    release = project_release(*repo)
+    if not release:
+        raise ValueError("no project release")
+    tag = release["tag_name"]
+    date = release["published_at"][:10]
+    if tag in (".", "..") or not re.fullmatch(r"[A-Za-z0-9._+-]+", tag) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        raise ValueError("invalid release tag or date")
+    asset = select_asset(item, release)
+    url = project_asset_url(repo, release, asset)
+    stem = item["name"]
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", stem):
+        stem = item.get("id") or repo[1]
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", stem):
+        raise ValueError("invalid file name")
+    ext = ".bin" if asset["name"].lower().endswith(".bin") else ".elf"
+    filename = f"{stem}_{tag}{ext}"
+    checksum = install_elf(ELF_DIR / filename, url, asset.get("digest"), item.get("extract_file"))
+    return dict(item, version=tag, last_update=date, filename=filename, source_direct=url,
+                checksum=checksum, url=f"{ELF_RAW}/{filename}")
 
 
 def main():
@@ -421,23 +518,22 @@ def main():
         raise ValueError("Upstream catalog is not a payloads_v2 document")
     icons_doc = fetch_json(UPSTREAM_ICONS)
     icons = icons_doc.get("icons", {}) if isinstance(icons_doc, dict) else {}
-    mirrored = []
-    shown = []
-    for item in catalog["payloads"]:
-        filename = item.get("filename")
-        if filename:
-            download_elf(item.get("url", ""), filename)
-        repo = github_repo(item.get("source"))
-        readme_text = fetch_readme(*repo) if repo else ""
-        page = with_project_page(item, readme_text)
-        shown.append(page)
-        copied = dict(item)
-        if filename:
-            copied["url"] = f"{ELF_RAW}/{filename}"
-        mirrored.append(copied)
     if not isinstance(icons_doc, dict) or not isinstance(icons, dict):
         raise ValueError("Upstream icons.json is not an icon catalog")
+    mirrored = []
+    for item in catalog["payloads"]:
+        try:
+            mirrored.append(mirror_project(item))
+        except (OSError, HTTPException, ValueError, KeyError, TypeError, re.error, zipfile.BadZipFile, RuntimeError) as exc:
+            print(f"  Cannot update {item['name']}: {exc}")
+            mirrored.append({"name": item["name"]})
     mirrored = sync_catalog(previous, mirrored, ELF_DIR)
+    shown = []
+    for item in mirrored:
+        repo = github_repo(direct_url(item.get("source")))
+        page = with_project_page(item, fetch_readme(*repo) if repo else "")
+        page["url"] = item.get("source_direct") or item["url"]
+        shown.append(page)
     atomic_json(ICONS_JSON, icons_doc)
     atomic_json(OUTPUT, proxy_catalog({
         "name": catalog_name(OUTPUT, catalog.get("name") or "PS5 Payloads"),

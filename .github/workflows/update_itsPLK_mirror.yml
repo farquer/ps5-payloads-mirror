@@ -24,6 +24,8 @@ jobs:
         run: git pull --rebase origin main
 
       - name: Update itsPLK catalog and README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python itsPLK/update_itsplk.py
 
       - name: Commit and push
