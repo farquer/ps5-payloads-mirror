@@ -29,6 +29,19 @@
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
     },
     {
+      "name": "PrefBar",
+      "filename": "PrefBar_v0.4.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PrefBar_v0.4.0.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "description": "在游戏画面上实时显示帧率、CPU 和 GPU 温度、内存占用等性能数据。",
+      "last_update": "2026-12-16",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
+    },
+    {
       "name": "ViceTuner",
       "filename": "ViceTuner_v2.4.0.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.4.0.elf",

@@ -7,6 +7,10 @@
     "asset_pattern": "kstuff\\.elf$",
     "firmware": "1.00–13.60"
   },
+  "PrefBar": {
+    "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
+    "firmware": "4.00–13.60"
+  },
   "ViceTuner": {
     "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
     "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
