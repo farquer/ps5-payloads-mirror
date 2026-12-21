@@ -1,4 +1,8 @@
 {
+  "kstuff-ng-p2k": {
+    "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
+    "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
+  },
   "LPZ-Framegen": {
     "asset_pattern": "lpz_framegen\\.elf$",
     "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"

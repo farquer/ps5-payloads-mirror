@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k_v1.05-p2k.2.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.05-p2k.2.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.05-p2k.2/kstuff-ng-p2k-1.05.2.elf",
+      "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
+      "last_update": "2026-12-17",
+      "version": "v1.05-p2k.2",
+      "category": "System & Jailbreak",
+      "checksum": "a0829f2e26d8615cb34d033c101d118f03894a15d611f034ac0b1b0962817af5",
+      "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
+    },
+    {
       "name": "LPZ-Framegen",
       "filename": "LPZ-Framegen_v2.0.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/LPZ-Framegen_v2.0.elf",
