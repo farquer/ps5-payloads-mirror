@@ -1,4 +1,8 @@
 {
+  "HearBridge-PS5": {
+    "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
+    "firmware": "已折腾 PS5；具体固件版本未声明"
+  },
   "kraken-mount": {
     "asset_pattern": "\\.elf$",
     "firmware": "未声明"
@@ -38,10 +42,6 @@
   "nexHEN": {
     "asset_pattern": "^nexHEN-PS5.*\\.elf$",
     "firmware": "已有内核漏洞的 PS5；假 PKG 依赖 kstuff"
-  },
-  "HearBridge-PS5": {
-    "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
-    "firmware": "已折腾 PS5；具体固件版本未声明"
   },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
