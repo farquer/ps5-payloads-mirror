@@ -1,4 +1,12 @@
 {
+  "kraken-mount": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "未声明"
+  },
+  "ps5-account-tools": {
+    "asset_pattern": "ps5-account-tools.*\\.elf$",
+    "firmware": "未声明"
+  },
   "kstuff-ng-p2k": {
     "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
     "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
@@ -18,10 +26,6 @@
   "ViceTuner": {
     "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
     "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
-  },
-  "kraken-mount": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "未声明"
   },
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
@@ -99,9 +103,5 @@
   "any-pad": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.01 已测试"
-  },
-  "ps5-account-tools": {
-    "asset_pattern": "ps5-account-tools.*\\.elf$",
-    "firmware": "未声明"
   }
 }
