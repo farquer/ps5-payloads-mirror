@@ -61,15 +61,15 @@
     {
       "id": "onionhen",
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/onionHEN_v1.0.0-beta9.elf",
+      "filename": "onionHEN_v1.0.0-beta10.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/onionHEN_v1.0.0-beta10.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
       "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-17",
-      "version": "v1.0.0-beta9",
+      "last_update": "2026-12-21",
+      "version": "v1.0.0-beta10",
       "category": "System & Jailbreak",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
