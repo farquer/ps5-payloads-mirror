@@ -77,7 +77,7 @@ https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/payloads_ghp
 <!-- ITSPLK_START -->
 | 图标 | 名称 | 版本 | 说明 | 支持固件 | 最近更新 | 源码 | 下载 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <img src="itsPLK/icon/ps5upload.png" width="128" alt=""> | **ps5upload** | `v13.1.50` | 把游戏、应用和自制程序传到已折腾 PS5，断线后可以续传。 | 1.00–14.22（5.10、9.60、13.60 已测试） | `2026-12-21` | [源码](https://github.com/phantomptr/ps5upload/releases) | [下载](https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-13.1.50.elf) |
+| <img src="itsPLK/icon/ps5upload.png" width="128" alt=""> | **ps5upload** | `v13.1.51` | 把游戏、应用和自制程序传到已折腾 PS5，断线后可以续传。 | 1.00–14.22（5.10、9.60、13.60 已测试） | `2026-12-21` | [源码](https://github.com/phantomptr/ps5upload/releases) | [下载](https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf) |
 | <img src="itsPLK/icon/garlic-savemgr.png" width="128" alt=""> | **garlic-savemgr** | `v2.0.8` | 在已折腾 PS5 上解密、加密和浏览存档，自带网页界面。 | 未声明 | `2026-12-19` | [源码](https://github.com/earthonion/garlic-savemgr/releases) | [下载](https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf) |
 | <img src="itsPLK/icon/ps5-dump-forge.png" width="128" alt=""> | **ps5-dump-forge** | `v0.7.0` | 在 PS5、Windows、macOS 和 Linux 上转换并编辑游戏转储和多种封装格式。 | 未声明 | `2026-12-19` | [源码](https://github.com/quer3q/ps5-dump-forge/releases) | [下载](https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf) |
 | <img src="itsPLK/icon/BFpilot.jpg" width="128" alt=""> | **BFpilot** | `v0.5.0` | 在 PS5 上通过浏览器使用的轻量文件管理器。 | 未声明 | `2026-12-19` | [源码](https://github.com/ItsBlurf/BFpilot/releases) | [下载](https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf) |
