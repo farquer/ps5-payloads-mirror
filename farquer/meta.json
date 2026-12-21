@@ -27,6 +27,10 @@
     "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
     "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
+  "ps5-web-file-manager": {
+    "asset_pattern": "^web-file-mgr.*\\.elf$",
+    "firmware": "未声明"
+  },
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
@@ -103,5 +107,9 @@
   "any-pad": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.01 已测试"
+  },
+  "nanoDNS": {
+    "asset_pattern": "^nanodns\\.elf$",
+    "firmware": "1.00–13.60"
   }
 }
