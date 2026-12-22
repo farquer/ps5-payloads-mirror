@@ -1,4 +1,8 @@
 {
+  "ViceTuner": {
+    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
@@ -26,10 +30,6 @@
   "PrefBar": {
     "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
     "firmware": "4.00–13.60"
-  },
-  "ViceTuner": {
-    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
-    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
   "ps5-web-file-manager": {
     "asset_pattern": "^web-file-mgr.*\\.elf$",

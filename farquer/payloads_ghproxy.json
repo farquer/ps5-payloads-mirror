@@ -3,6 +3,19 @@
   "icons_url": "icon-index/bd941677f3887cd33947bd10609e5caa689508f8deda6021be7d1c1822c9ea15.json",
   "payloads": [
     {
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.4.1.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
+      "last_update": "2026-12-22",
+      "version": "v2.4.1",
+      "category": "Utilities & Tools",
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
       "name": "HearBridge-PS5",
       "filename": "HearBridge-PS5_v1.5.1.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HearBridge-PS5_v1.5.1.elf",
@@ -92,19 +105,6 @@
       "category": "Utilities & Tools",
       "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
       "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.4.0.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
-      "last_update": "2026-12-16",
-      "version": "v2.4.0",
-      "category": "Utilities & Tools",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "ps5-web-file-manager",
