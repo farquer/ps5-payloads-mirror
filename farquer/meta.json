@@ -19,6 +19,10 @@
     "asset_pattern": "^syslang\\-zh\\-Hant-v[0-9][0-9A-Za-z.+-]*\\.elf$",
     "firmware": "已在 4.03、12.20、13.60 测试"
   },
+  "ps5-web-file-manager": {
+    "asset_pattern": "^web-file-mgr.*\\.elf$",
+    "firmware": "未声明"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
@@ -42,10 +46,6 @@
   "PrefBar": {
     "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
     "firmware": "4.00–13.60"
-  },
-  "ps5-web-file-manager": {
-    "asset_pattern": "^web-file-mgr.*\\.elf$",
-    "firmware": "未声明"
   },
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
