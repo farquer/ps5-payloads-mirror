@@ -16,6 +16,19 @@
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
     },
     {
+      "name": "PS5-Cleanup",
+      "filename": "PS5-Cleanup_v1.9.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-Cleanup_v1.9.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
+      "last_update": "2026-12-23",
+      "version": "v1.9",
+      "category": "Utilities & Tools",
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
+    },
+    {
       "name": "ViceTuner",
       "filename": "ViceTuner_v2.4.1.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.4.1.elf",
@@ -157,19 +170,6 @@
       "category": "Utilities & Tools",
       "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
       "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
-    },
-    {
-      "name": "PS5-Cleanup",
-      "filename": "PS5-Cleanup_v1.8.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-Cleanup_v1.8.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
-      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
-      "last_update": "2026-12-13",
-      "version": "v1.8",
-      "category": "Utilities & Tools",
-      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
-      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
       "name": "nexHEN",
