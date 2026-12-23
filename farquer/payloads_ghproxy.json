@@ -3,6 +3,19 @@
   "icons_url": "icon-index/bd941677f3887cd33947bd10609e5caa689508f8deda6021be7d1c1822c9ea15.json",
   "payloads": [
     {
+      "name": "kraken-mount",
+      "filename": "kraken-mount_v0.6.2.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kraken-mount_v0.6.2.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
+      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
+      "last_update": "2026-12-23",
+      "version": "v0.6.2",
+      "category": "Utilities & Tools",
+      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
+    },
+    {
       "name": "ViceTuner",
       "filename": "ViceTuner_v2.4.1.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ViceTuner_v2.4.1.elf",
@@ -14,19 +27,6 @@
       "category": "Utilities & Tools",
       "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
-    },
-    {
-      "name": "kraken-mount",
-      "filename": "kraken-mount_v0.6.1.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kraken-mount_v0.6.1.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
-      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
-      "last_update": "2026-12-22",
-      "version": "v0.6.1",
-      "category": "Utilities & Tools",
-      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
     },
     {
       "name": "OmniPad-CE",
