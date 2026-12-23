@@ -77,7 +77,7 @@ https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/payloads_ghp
 <!-- ITSPLK_START -->
 | 图标 | 名称 | 版本 | 说明 | 支持固件 | 最近更新 | 源码 | 下载 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <img src="itsPLK/icon/ps5upload.png" width="128" alt=""> | **ps5upload** | `v13.1.55` | 把游戏、应用和自制程序传到已折腾 PS5，断线后可以续传。 | 1.00–14.22（5.10、9.60、13.60 已测试） | `2026-12-22` | [源码](https://github.com/phantomptr/ps5upload/releases) | [下载](https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf) |
+| <img src="itsPLK/icon/ps5upload.png" width="128" alt=""> | **ps5upload** | `v13.1.56` | 把游戏、应用和自制程序传到已折腾 PS5，断线后可以续传。 | 1.00–14.22（5.10、9.60、13.60 已测试） | `2026-12-23` | [源码](https://github.com/phantomptr/ps5upload/releases) | [下载](https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf) |
 | <img src="itsPLK/icon/BFpilot.jpg" width="128" alt=""> | **BFpilot** | `v0.5.1` | 在 PS5 上通过浏览器使用的轻量文件管理器。 | 未声明 | `2026-12-21` | [源码](https://github.com/ItsBlurf/BFpilot/releases) | [下载](https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf) |
 | <img src="itsPLK/icon/onionHEN.png" width="128" alt=""> | **onionHEN** | `v1.0.0-beta10` | 面向 PS5 的一体化 HEN 和工具箱。 | 未声明 | `2026-12-21` | [源码](https://github.com/aydencharles/onionHEN/releases) | [下载](https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf) |
 | <img src="itsPLK/icon/garlic-savemgr.png" width="128" alt=""> | **garlic-savemgr** | `v2.0.8` | 在已折腾 PS5 上解密、加密和浏览存档，自带网页界面。 | 未声明 | `2026-12-19` | [源码](https://github.com/earthonion/garlic-savemgr/releases) | [下载](https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf) |
