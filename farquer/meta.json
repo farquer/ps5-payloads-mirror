@@ -27,6 +27,10 @@
     "asset_pattern": "^web-file-mgr.*\\.elf$",
     "firmware": "未声明"
   },
+  "Leonida-Enhanced-Edition": {
+    "asset_pattern": "^leonida-ee\\.elf$",
+    "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"

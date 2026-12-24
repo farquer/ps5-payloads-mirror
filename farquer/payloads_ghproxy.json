@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/bd941677f3887cd33947bd10609e5caa689508f8deda6021be7d1c1822c9ea15.json",
+  "icons_url": "icon-index/051a132f0f7e110114cfdb35b2455aad958e0f950edc52300e85fcc3705a5cd6.json",
   "payloads": [
     {
       "name": "kraken-mount",
@@ -92,6 +92,19 @@
       "category": "Utilities & Tools",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "icon_key": "bafc4828a520a5c078400ac8c77d97d2de8b444d96f0de0f7a9e29c3d4c2bf6f"
+    },
+    {
+      "name": "Leonida-Enhanced-Edition",
+      "filename": "Leonida-Enhanced-Edition_v2.1.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v2.1.1.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v2.1.1/leonida-ee.elf",
+      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
+      "last_update": "2026-12-22",
+      "version": "v2.1.1",
+      "category": "Utilities & Tools",
+      "checksum": "eca39e46897847851c2a880343b32d3bccae56c20e11d34de01fb8b6f505130a",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
       "name": "HearBridge-PS5",
