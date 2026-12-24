@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-PS5_v1.5.2.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/HearBridge-PS5_v1.5.2.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
+      "last_update": "2026-12-24",
+      "version": "v1.5.2",
+      "category": "Utilities & Tools",
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
+    },
+    {
       "name": "kraken-mount",
       "filename": "kraken-mount_v0.6.2.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kraken-mount_v0.6.2.elf",
@@ -105,19 +118,6 @@
       "category": "Utilities & Tools",
       "checksum": "eca39e46897847851c2a880343b32d3bccae56c20e11d34de01fb8b6f505130a",
       "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
-    },
-    {
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-PS5_v1.5.1.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/HearBridge-PS5_v1.5.1.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
-      "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
-      "last_update": "2026-12-21",
-      "version": "v1.5.1",
-      "category": "Utilities & Tools",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
-      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
     },
     {
       "name": "ps5-account-tools",
