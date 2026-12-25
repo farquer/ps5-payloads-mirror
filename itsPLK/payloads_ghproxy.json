@@ -33,15 +33,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.3.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/ps5upload_v14.0.3.elf",
+      "filename": "ps5upload_v14.0.5.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/ps5upload_v14.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
       "last_update": "2026-12-25",
-      "version": "v14.0.3",
+      "version": "v14.0.5",
       "category": "Networking & Servers",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -61,16 +61,16 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd_1.7.2.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/zftpd_1.7.2.elf",
+      "filename": "zftpd_v1.7.3.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/zftpd_v1.7.3.elf",
       "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
       "asset_pattern": "zhttp",
       "description": "Zero-copy FTP/HTTP Server",
-      "last_update": "2026-12-24",
-      "version": "1.7.2",
+      "last_update": "2026-12-25",
+      "version": "v1.7.3",
       "category": "Networking & Servers",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
