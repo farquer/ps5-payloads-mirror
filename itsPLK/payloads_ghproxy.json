@@ -118,15 +118,15 @@
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.8-sdk050.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/garlic-savemgr_v2.0.8-sdk050.elf",
+      "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/itsPLK/elf/garlic-savemgr_v2.0.8-sdk-src.elf",
       "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-24",
-      "version": "v2.0.8-sdk050",
+      "last_update": "2026-12-25",
+      "version": "v2.0.8-sdk-src",
       "category": "Files & Saves",
-      "checksum": "17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
