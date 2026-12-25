@@ -17,16 +17,55 @@
     },
     {
       "name": "HearBridge-PS5",
-      "filename": "HearBridge-PS5_v1.5.2.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/HearBridge-PS5_v1.5.2.elf",
+      "filename": "HearBridge-PS5_v1.5.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/HearBridge-PS5_v1.5.3.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
       "description": "通过 PS5 内置蓝牙或兼容的 USB 蓝牙适配器，将游戏和系统声音输出到蓝牙耳机。",
-      "last_update": "2026-12-24",
-      "version": "v1.5.2",
+      "last_update": "2026-12-25",
+      "version": "v1.5.3",
       "category": "Utilities & Tools",
-      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
+    },
+    {
+      "name": "kraken-mount",
+      "filename": "kraken-mount_v0.6.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kraken-mount_v0.6.3.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
+      "last_update": "2026-12-25",
+      "version": "v0.6.3",
+      "category": "Utilities & Tools",
+      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
+      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
+    },
+    {
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.4.3.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
+      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
+      "last_update": "2026-12-25",
+      "version": "v2.4.3",
+      "category": "Utilities & Tools",
+      "checksum": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
+      "name": "Leonida-Enhanced-Edition",
+      "filename": "Leonida-Enhanced-Edition_v3.0.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.0.0.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.0/leonida-ee.elf",
+      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
+      "last_update": "2026-12-25",
+      "version": "v3.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "31c36549c1578416dbfec481b944085ac049370fb45004a238d1c24d35705663",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
       "name": "PrefBar",
@@ -55,19 +94,6 @@
       "icon_key": "f1c2fb67c27d1577abaa252574b73a7e66b7fd0e14f350277c354b652e6011e2"
     },
     {
-      "name": "kraken-mount",
-      "filename": "kraken-mount_v0.6.2.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kraken-mount_v0.6.2.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
-      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
-      "last_update": "2026-12-23",
-      "version": "v0.6.2",
-      "category": "Utilities & Tools",
-      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
-      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
-    },
-    {
       "name": "PS5-Cleanup",
       "filename": "PS5-Cleanup_v1.9.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/PS5-Cleanup_v1.9.elf",
@@ -79,19 +105,6 @@
       "category": "Utilities & Tools",
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.2.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.4.2.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
-      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
-      "last_update": "2026-12-23",
-      "version": "v2.4.2",
-      "category": "Utilities & Tools",
-      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "OmniPad-CE",
@@ -144,19 +157,6 @@
       "category": "Utilities & Tools",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "icon_key": "bafc4828a520a5c078400ac8c77d97d2de8b444d96f0de0f7a9e29c3d4c2bf6f"
-    },
-    {
-      "name": "Leonida-Enhanced-Edition",
-      "filename": "Leonida-Enhanced-Edition_v2.1.1.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v2.1.1.elf",
-      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v2.1.1/leonida-ee.elf",
-      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
-      "last_update": "2026-12-22",
-      "version": "v2.1.1",
-      "category": "Utilities & Tools",
-      "checksum": "eca39e46897847851c2a880343b32d3bccae56c20e11d34de01fb8b6f505130a",
-      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
       "name": "ps5-account-tools",

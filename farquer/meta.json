@@ -7,6 +7,18 @@
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
   },
+  "kraken-mount": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "未声明"
+  },
+  "ViceTuner": {
+    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
+  },
+  "Leonida-Enhanced-Edition": {
+    "asset_pattern": "^leonida-ee\\.elf$",
+    "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
+  },
   "PrefBar": {
     "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
     "firmware": "4.00–13.60"
@@ -15,17 +27,9 @@
     "asset_pattern": "^nanodns\\.elf$",
     "firmware": "1.00–13.60"
   },
-  "kraken-mount": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "未声明"
-  },
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
-  },
-  "ViceTuner": {
-    "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
-    "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
   },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
@@ -42,10 +46,6 @@
   "ps5-web-file-manager": {
     "asset_pattern": "^web-file-mgr.*\\.elf$",
     "firmware": "未声明"
-  },
-  "Leonida-Enhanced-Edition": {
-    "asset_pattern": "^leonida-ee\\.elf$",
-    "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
   },
   "ps5-account-tools": {
     "asset_pattern": "ps5-account-tools.*\\.elf$",
