@@ -1,4 +1,8 @@
 {
+  "nexHEN": {
+    "asset_pattern": "^nexHEN-PS5.*\\.elf$",
+    "firmware": "已有内核漏洞的 PS5；假 PKG 依赖 kstuff"
+  },
   "HearBridge-PS5": {
     "asset_pattern": "^HearBridge[-_]v?\\d+(?:\\.\\d+)+(?:[-.](?:alpha|beta|rc)\\d*)?\\.elf$",
     "firmware": "已折腾 PS5；具体固件版本未声明"
@@ -58,10 +62,6 @@
   "kstuff-ng": {
     "asset_pattern": "kstuff\\.elf$",
     "firmware": "1.00–13.60"
-  },
-  "nexHEN": {
-    "asset_pattern": "^nexHEN-PS5.*\\.elf$",
-    "firmware": "已有内核漏洞的 PS5；假 PKG 依赖 kstuff"
   },
   "ProsperoSunshine": {
     "asset_pattern": "^PPSA47989\\.zip$",

@@ -3,6 +3,19 @@
   "icons_url": "icon-index/051a132f0f7e110114cfdb35b2455aad958e0f950edc52300e85fcc3705a5cd6.json",
   "payloads": [
     {
+      "name": "nexHEN",
+      "filename": "nexHEN_v1.50.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v1.50.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
+      "last_update": "2026-12-25",
+      "version": "v1.50",
+      "category": "System & Jailbreak",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
+    },
+    {
       "name": "HearBridge-PS5",
       "filename": "HearBridge-PS5_v1.5.2.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/HearBridge-PS5_v1.5.2.elf",
@@ -196,19 +209,6 @@
       "category": "System & Jailbreak",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
-    },
-    {
-      "name": "nexHEN",
-      "filename": "nexHEN_v1.10.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v1.10.elf",
-      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
-      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
-      "last_update": "2026-12-13",
-      "version": "v1.10",
-      "category": "System & Jailbreak",
-      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
-      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
     },
     {
       "name": "ProsperoSunshine",
