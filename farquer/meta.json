@@ -51,6 +51,14 @@
     "asset_pattern": "ps5-account-tools.*\\.elf$",
     "firmware": "未声明"
   },
+  "FGNG": {
+    "asset_pattern": "^ps5-fg-ng-\\d+(?:\\.\\d+)+\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro，需 ELF 加载器；GTA VI 01.002.001；PS5 Pro 11.60 已测试"
+  },
+  "FGNG-LSFG4": {
+    "asset_pattern": "^ps5-fg-ng-\\d+(?:\\.\\d+)+-lsfg4\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro，需 ELF 加载器；GTA VI 01.002.001；固件范围未声明"
+  },
   "kstuff-ng-p2k": {
     "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
     "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"

@@ -1,6 +1,6 @@
 {
   "name": "farquer PS5 Payloads source (proxy)",
-  "icons_url": "icon-index/051a132f0f7e110114cfdb35b2455aad958e0f950edc52300e85fcc3705a5cd6.json",
+  "icons_url": "icon-index/22f2a13c31f355675caf0fe5665eb45b9f18836a66df1fef02aa18dd463f55db.json",
   "payloads": [
     {
       "name": "nexHEN",
@@ -170,6 +170,32 @@
       "category": "Utilities & Tools",
       "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
       "icon_key": "76757bd917aac4d6f060dc3d78a52899ff763e692ecb4f5ab3fabae0cd258745"
+    },
+    {
+      "name": "FGNG",
+      "filename": "FGNG_v1.0.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/FGNG_v1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "description": "GTA VI 01.002.001 普通版（推荐），自带 MOTION 和 FSR3 插帧，无需电脑，与 LSFG4 版二选一。",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
+    },
+    {
+      "name": "FGNG-LSFG4",
+      "filename": "FGNG-LSFG4_v1.0.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/FGNG-LSFG4_v1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "description": "GTA VI 01.002.001 插帧版，4K 输出下可用自制数据包将 MOTION 换成 LSFG 4.0，保留 FSR3，无包时等同普通版。",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
+      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
     },
     {
       "name": "kstuff-ng-p2k",
