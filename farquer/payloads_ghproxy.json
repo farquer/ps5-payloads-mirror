@@ -3,6 +3,45 @@
   "icons_url": "icon-index/22f2a13c31f355675caf0fe5665eb45b9f18836a66df1fef02aa18dd463f55db.json",
   "payloads": [
     {
+      "name": "Leonida-Enhanced-Edition",
+      "filename": "Leonida-Enhanced-Edition_v3.0.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.0.1.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.1/leonida-ee.elf",
+      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
+      "last_update": "2026-12-26",
+      "version": "v3.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "ca63eb2fa6bec5249a664a4516e24b8929c6a9ddbb06f88543718c9a2439d6ff",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
+    },
+    {
+      "name": "PrefBar",
+      "filename": "PrefBar_v0.4.2.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PrefBar_v0.4.2.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
+      "description": "在游戏画面上实时显示帧率、CPU 和 GPU 温度、内存占用等性能数据。",
+      "last_update": "2026-12-26",
+      "version": "v0.4.2",
+      "category": "Utilities & Tools",
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
+    },
+    {
+      "name": "ps5-account-activator",
+      "filename": "ps5-account-activator_v2.3.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-account-activator_v2.3.0.elf",
+      "source": "https://github.com/Epinorr/ps5-account-activator/releases",
+      "source_direct": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.3.0/AIO-Activator_v2.3.0.elf",
+      "description": "一次完成当前用户的离线账号激活和 NP 假登录。",
+      "last_update": "2026-12-26",
+      "version": "v2.3.0",
+      "category": "Utilities & Tools",
+      "checksum": "b36a9d4890be2c7fb40db399a3b80a34ffe365ebc76ae7cd69c553472aca64c6",
+      "icon_key": "4e477b59e0f329bb4459b70bb5ae1d22ea8ab817afcd04656351f069be704907"
+    },
+    {
       "name": "nexHEN",
       "filename": "nexHEN_v1.50.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v1.50.elf",
@@ -53,32 +92,6 @@
       "category": "Utilities & Tools",
       "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
       "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
-    },
-    {
-      "name": "Leonida-Enhanced-Edition",
-      "filename": "Leonida-Enhanced-Edition_v3.0.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.0.0.elf",
-      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.0/leonida-ee.elf",
-      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
-      "last_update": "2026-12-25",
-      "version": "v3.0.0",
-      "category": "Utilities & Tools",
-      "checksum": "31c36549c1578416dbfec481b944085ac049370fb45004a238d1c24d35705663",
-      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
-    },
-    {
-      "name": "PrefBar",
-      "filename": "PrefBar_v0.4.1.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PrefBar_v0.4.1.elf",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
-      "description": "在游戏画面上实时显示帧率、CPU 和 GPU 温度、内存占用等性能数据。",
-      "last_update": "2026-12-24",
-      "version": "v0.4.1",
-      "category": "Utilities & Tools",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
     },
     {
       "name": "nanoDNS",
@@ -378,19 +391,6 @@
       "category": "Utilities & Tools",
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "icon_key": "7ca6659b5988fb89c4707e05f8e7d128c46c4ef5910da6334d7b38b5de8b90ba"
-    },
-    {
-      "name": "ps5-account-activator",
-      "filename": "ps5-account-activator_v2.1.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-account-activator_v2.1.0.elf",
-      "source": "https://github.com/Epinorr/ps5-account-activator/releases",
-      "source_direct": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.1.0/AIO-Activator_v2.1.0.elf",
-      "description": "一次完成当前用户的离线账号激活和 NP 假登录。",
-      "last_update": "2026-10-17",
-      "version": "v2.1.0",
-      "category": "Utilities & Tools",
-      "checksum": "92ef418c503aea340b058485b42f917f2ceedcc4b64acd6867d20cc30c9e93ff",
-      "icon_key": "4e477b59e0f329bb4459b70bb5ae1d22ea8ab817afcd04656351f069be704907"
     },
     {
       "name": "any-pad",

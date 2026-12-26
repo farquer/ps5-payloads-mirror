@@ -1,4 +1,16 @@
 {
+  "Leonida-Enhanced-Edition": {
+    "asset_pattern": "^leonida-ee\\.elf$",
+    "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
+  },
+  "PrefBar": {
+    "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
+    "firmware": "4.00–13.60"
+  },
+  "ps5-account-activator": {
+    "asset_pattern": "AIO-Activator.*\\.elf$",
+    "firmware": "未声明"
+  },
   "nexHEN": {
     "asset_pattern": "^nexHEN-PS5.*\\.elf$",
     "firmware": "已有内核漏洞的 PS5；假 PKG 依赖 kstuff"
@@ -14,14 +26,6 @@
   "ViceTuner": {
     "asset_pattern": "^ViceTuner(?:[._-]v?\\d[\\w.+-]*)?\\.elf$",
     "firmware": "已折腾 PS5 / PS5 Pro；GTA VI v01.002.001、v01.002.002（PPSA01547、PPSA29660、PPSA38500）"
-  },
-  "Leonida-Enhanced-Edition": {
-    "asset_pattern": "^leonida-ee\\.elf$",
-    "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
-  },
-  "PrefBar": {
-    "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
-    "firmware": "4.00–13.60"
   },
   "nanoDNS": {
     "asset_pattern": "^nanodns\\.elf$",
@@ -115,10 +119,6 @@
   "PlayTime": {
     "asset_pattern": "PlayTime.*\\.elf$",
     "firmware": "随 loader 支持的全部固件"
-  },
-  "ps5-account-activator": {
-    "asset_pattern": "AIO-Activator.*\\.elf$",
-    "firmware": "未声明"
   },
   "any-pad": {
     "asset_pattern": "\\.elf$",
