@@ -30,15 +30,15 @@
     },
     {
       "name": "Leonida-Enhanced-Edition",
-      "filename": "Leonida-Enhanced-Edition_v3.1.0.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.1.0.elf",
+      "filename": "Leonida-Enhanced-Edition_v3.2.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.2.0.elf",
       "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.1.0/leonida-ee.elf",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
       "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
-      "last_update": "2026-12-26",
-      "version": "v3.1.0",
+      "last_update": "2026-12-27",
+      "version": "v3.2.0",
       "category": "Utilities & Tools",
-      "checksum": "8d664af96c72a66228ac714c2a8296ce70a6ea7f7bd6a6ebf97afc019ff0edd6",
+      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
       "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
