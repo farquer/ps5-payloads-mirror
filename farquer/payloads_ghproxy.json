@@ -3,6 +3,32 @@
   "icons_url": "icon-index/22f2a13c31f355675caf0fe5665eb45b9f18836a66df1fef02aa18dd463f55db.json",
   "payloads": [
     {
+      "name": "kraken-mount",
+      "filename": "kraken-mount_v0.6.4.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kraken-mount_v0.6.4.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
+      "last_update": "2026-12-27",
+      "version": "v0.6.4",
+      "category": "Utilities & Tools",
+      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
+    },
+    {
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.1.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.1.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.1/kstuff-ng-p2k-1.06.1.elf",
+      "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
+      "last_update": "2026-12-27",
+      "version": "v1.06-p2k.1",
+      "category": "System & Jailbreak",
+      "checksum": "1f534836ca24a13cd904f239e2c197313e72277a782441e849c74e952f722b76",
+      "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
+    },
+    {
       "name": "Leonida-Enhanced-Edition",
       "filename": "Leonida-Enhanced-Edition_v3.1.0.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.1.0.elf",
@@ -92,19 +118,6 @@
       "category": "Utilities & Tools",
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
-    },
-    {
-      "name": "kraken-mount",
-      "filename": "kraken-mount_v0.6.3.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kraken-mount_v0.6.3.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
-      "description": "从内置 SSD、M.2 和 USB 挂载 PS5 游戏",
-      "last_update": "2026-12-25",
-      "version": "v0.6.3",
-      "category": "Utilities & Tools",
-      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
-      "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
     },
     {
       "name": "nanoDNS",
@@ -222,19 +235,6 @@
       "category": "Utilities & Tools",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
-    },
-    {
-      "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k_v1.05-p2k.2.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng-p2k_v1.05-p2k.2.elf",
-      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
-      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.05-p2k.2/kstuff-ng-p2k-1.05.2.elf",
-      "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
-      "last_update": "2026-12-17",
-      "version": "v1.05-p2k.2",
-      "category": "System & Jailbreak",
-      "checksum": "a0829f2e26d8615cb34d033c101d118f03894a15d611f034ac0b1b0962817af5",
-      "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
     },
     {
       "name": "LPZ-Framegen",
