@@ -42,6 +42,32 @@
       "icon_key": "4e477b59e0f329bb4459b70bb5ae1d22ea8ab817afcd04656351f069be704907"
     },
     {
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
+      "last_update": "2026-12-26",
+      "version": "v2.4.4",
+      "category": "Utilities & Tools",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
+    },
+    {
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.06.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.06.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
+      "category": "System & Jailbreak",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
+    },
+    {
       "name": "nexHEN",
       "filename": "nexHEN_v1.50.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/nexHEN_v1.50.elf",
@@ -79,19 +105,6 @@
       "category": "Utilities & Tools",
       "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.3b.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ViceTuner_v2.4.3b.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
-      "description": "实时调节 GTA VI 的帧率、渲染分辨率和帧生成模式。",
-      "last_update": "2026-12-25",
-      "version": "v2.4.3b",
-      "category": "Utilities & Tools",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "icon_key": "765253a1a146b9718acc674c291e1e9ab48cc48082d29d308e6500b919e4b0c4"
     },
     {
       "name": "nanoDNS",
@@ -235,19 +248,6 @@
       "category": "Utilities & Tools",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
-    },
-    {
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.05.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng_v1.05.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-      "description": "支持固件 1.00–13.60 的 kstuff，12.00–13.60 集成 FPKG。",
-      "last_update": "2026-12-16",
-      "version": "v1.05",
-      "category": "System & Jailbreak",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
     },
     {
       "name": "ProsperoSunshine",
