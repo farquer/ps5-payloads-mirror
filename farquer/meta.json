@@ -11,6 +11,10 @@
     "asset_pattern": "^leonida-ee\\.elf$",
     "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
   },
+  "OmniPad-CE": {
+    "asset_pattern": "^OmniPad-CE\\.elf$",
+    "firmware": "7.00–13.60"
+  },
   "PrefBar": {
     "asset_pattern": "^PrefBar[-_]v?\\d+(?:\\.\\d+)+\\.elf$",
     "firmware": "4.00–13.60"
@@ -42,10 +46,6 @@
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
-  },
-  "OmniPad-CE": {
-    "asset_pattern": "^OmniPad-CE\\.elf$",
-    "firmware": "7.00–13.60"
   },
   "syslang-zh-Hans": {
     "asset_pattern": "^syslang\\-zh\\-Hans-v[0-9][0-9A-Za-z.+-]*\\.elf$",
