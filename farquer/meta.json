@@ -1,11 +1,11 @@
 {
-  "kraken-mount": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "未声明"
-  },
   "kstuff-ng-p2k": {
     "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
     "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
+  },
+  "kraken-mount": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "未声明"
   },
   "Leonida-Enhanced-Edition": {
     "asset_pattern": "^leonida-ee\\.elf$",
