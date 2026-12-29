@@ -43,6 +43,10 @@
     "asset_pattern": "^nanodns\\.elf$",
     "firmware": "1.00–13.60"
   },
+  "ViceFX": {
+    "asset_pattern": "^ps5-vicefx-v?\\d+(?:\\.\\d+)+\\.elf$",
+    "firmware": "已折腾 PS5 / PS5 Pro（上游称不限固件，需 kstuff 和 ELF 加载器）；GTA VI 01.003.001（PPSA38500、PPSA01547）或 01.002.001（PPSA38500）"
+  },
   "PS5-Cleanup": {
     "asset_pattern": "\\.elf$",
     "firmware": "10.60–13.60（已测试，含 Slim 和 Pro）"
