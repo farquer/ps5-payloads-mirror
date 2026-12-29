@@ -4,15 +4,15 @@
   "payloads": [
     {
       "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k_v1.06-p2k.2.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.2.elf",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.3.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.3.elf",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
-      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
       "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
-      "last_update": "2026-12-28",
-      "version": "v1.06-p2k.2",
+      "last_update": "2026-12-29",
+      "version": "v1.06-p2k.3",
       "category": "System & Jailbreak",
-      "checksum": "defa79131e9d90c3c09c747daf3b88ed976950625d74d81c13cb1dc1681a94ca",
+      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
       "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
     },
     {
