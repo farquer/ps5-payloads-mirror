@@ -3,13 +3,26 @@
     "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
     "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
   },
-  "kraken-mount": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "未声明"
-  },
   "Leonida-Enhanced-Edition": {
     "asset_pattern": "^leonida-ee\\.elf$",
     "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
+  },
+  "ProsperoSunshine": {
+    "asset_pattern": "^PPSA47989\\.zip$",
+    "extract_file": "PPSA47989/payloads/prospero_sunshine.elf",
+    "firmware": "需 ELF 加载器；上游已测试 13.00、10.20"
+  },
+  "ps5-chs-home": {
+    "asset_pattern": "^ps5\\-chs\\-home\\.elf$",
+    "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
+  },
+  "ps5-cht-home": {
+    "asset_pattern": "^ps5\\-cht\\-home\\.elf$",
+    "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
+  },
+  "kraken-mount": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "未声明"
   },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
@@ -79,11 +92,6 @@
     "asset_pattern": "lpz_framegen\\.elf$",
     "firmware": "已折腾 Base PS5（Fat/Slim，不支持 Pro）；13.60 开发，4.03、7.61、11.60、13.40 有测试报告；PPSA38500 v01.002.001（v01.002.002 有测试报告）"
   },
-  "ProsperoSunshine": {
-    "asset_pattern": "^PPSA47989\\.zip$",
-    "extract_file": "PPSA47989/payloads/prospero_sunshine.elf",
-    "firmware": "需 ELF 加载器；上游已测试 13.00、10.20"
-  },
   "PS5-LiteJB": {
     "asset_pattern": "^PS5_LiteJB_.*\\.elf$",
     "firmware": "3.00–13.60"
@@ -91,14 +99,6 @@
   "VI-Patch": {
     "asset_pattern": "vi-patch.*\\.elf$",
     "firmware": "GTA VI v01.002.001 / v01.002.002（PPSA38500）"
-  },
-  "ps5-chs-home": {
-    "asset_pattern": "^ps5\\-chs\\-home\\.elf$",
-    "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
-  },
-  "ps5-cht-home": {
-    "asset_pattern": "^ps5\\-cht\\-home\\.elf$",
-    "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
   },
   "kstuff-1.15-dr": {
     "asset_pattern": "kstuff.*\\.elf$",

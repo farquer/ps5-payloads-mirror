@@ -16,6 +16,58 @@
       "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
     },
     {
+      "name": "Leonida-Enhanced-Edition",
+      "filename": "Leonida-Enhanced-Edition_v3.3.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.3.0.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
+      "last_update": "2026-12-29",
+      "version": "v3.3.0",
+      "category": "Utilities & Tools",
+      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
+    },
+    {
+      "name": "ProsperoSunshine",
+      "filename": "ProsperoSunshine_v1.0.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ProsperoSunshine_v1.0.0.elf",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "source_direct": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/PPSA47989.zip",
+      "description": "将 PS5 画面和游戏音频串流至局域网内的 Moonlight 客户端，并接收客户端的手柄输入。",
+      "last_update": "2026-12-29",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
+      "icon_key": "5b5fd0ea6eb9be2bf8ef78a2db50fdee8d89bc5e7f5b3cdf8d0c13cc681f37fd"
+    },
+    {
+      "name": "ps5-chs-home",
+      "filename": "ps5-chs-home_v0.4.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-chs-home_v0.4.elf",
+      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
+      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.4/ps5-chs-home.elf",
+      "description": "将日版锁区 PS5 的系统语言切换为简体中文，并自动返回主页。",
+      "last_update": "2026-12-29",
+      "version": "v0.4",
+      "category": "Utilities & Tools",
+      "checksum": "fc1b33d1c29edc2c989007b14a955d35034abf5503e88f7304e7878c098bfb18",
+      "icon_key": "61314096d4b7b9010b86e6b721738ecf327a6c7b4a461edb8d625cfe47fd0c7d"
+    },
+    {
+      "name": "ps5-cht-home",
+      "filename": "ps5-cht-home_v0.4.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-cht-home_v0.4.elf",
+      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
+      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.4/ps5-cht-home.elf",
+      "description": "将日版锁区 PS5 的系统语言切换为繁体中文，并自动返回主页。",
+      "last_update": "2026-12-29",
+      "version": "v0.4",
+      "category": "Utilities & Tools",
+      "checksum": "04a67c7254ae79a680311e6f00fde18711ae2206031f4a5813f3fc73d02abe8b",
+      "icon_key": "b7ebc8234662d975023af993ff554af09d35e5091162606eb2f2b3ac039c349c"
+    },
+    {
       "name": "kraken-mount",
       "filename": "kraken-mount_v0.6.4.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kraken-mount_v0.6.4.elf",
@@ -27,19 +79,6 @@
       "category": "Utilities & Tools",
       "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
-    },
-    {
-      "name": "Leonida-Enhanced-Edition",
-      "filename": "Leonida-Enhanced-Edition_v3.2.0.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.2.0.elf",
-      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
-      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
-      "last_update": "2026-12-27",
-      "version": "v3.2.0",
-      "category": "Utilities & Tools",
-      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
-      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
       "name": "OmniPad-CE",
@@ -263,19 +302,6 @@
       "icon_key": "22a91781f275cb153dd36e8cf94430d975868d202df5dee1a871a321afdfa650"
     },
     {
-      "name": "ProsperoSunshine",
-      "filename": "ProsperoSunshine_v0.9.4.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ProsperoSunshine_v0.9.4.elf",
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
-      "source_direct": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
-      "description": "将 PS5 画面和游戏音频串流至局域网内的 Moonlight 客户端，并接收客户端的手柄输入。",
-      "last_update": "2026-12-12",
-      "version": "v0.9.4",
-      "category": "Utilities & Tools",
-      "checksum": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa",
-      "icon_key": "5b5fd0ea6eb9be2bf8ef78a2db50fdee8d89bc5e7f5b3cdf8d0c13cc681f37fd"
-    },
-    {
       "name": "PS5-LiteJB",
       "filename": "PS5-LiteJB_v1.0.3.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-LiteJB_v1.0.3.elf",
@@ -300,32 +326,6 @@
       "category": "Utilities & Tools",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "icon_key": "9fd0deeb994e6c6ad56042b245e6548d8080a70d6c2a763bc72882f7a0791550"
-    },
-    {
-      "name": "ps5-chs-home",
-      "filename": "ps5-chs-home_v0.2.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-chs-home_v0.2.elf",
-      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
-      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.2/ps5-chs-home.elf",
-      "description": "将日版锁区 PS5 的系统语言切换为简体中文，并自动返回主页。",
-      "last_update": "2026-12-02",
-      "version": "v0.2",
-      "category": "Utilities & Tools",
-      "checksum": "9d8440ea778ed14decf66acc3397dfa8b5fbff0f623805903c84e58ced792bc2",
-      "icon_key": "61314096d4b7b9010b86e6b721738ecf327a6c7b4a461edb8d625cfe47fd0c7d"
-    },
-    {
-      "name": "ps5-cht-home",
-      "filename": "ps5-cht-home_v0.2.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/ps5-cht-home_v0.2.elf",
-      "source": "https://github.com/diyforfun/ps5-cn-home/releases",
-      "source_direct": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.2/ps5-cht-home.elf",
-      "description": "将日版锁区 PS5 的系统语言切换为繁体中文，并自动返回主页。",
-      "last_update": "2026-12-02",
-      "version": "v0.2",
-      "category": "Utilities & Tools",
-      "checksum": "c9f307604a71461d2319d7e1265939f41ac0315ad0ee0361a1185d05412eb85c",
-      "icon_key": "b7ebc8234662d975023af993ff554af09d35e5091162606eb2f2b3ac039c349c"
     },
     {
       "name": "kstuff-1.15-dr",
