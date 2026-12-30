@@ -3,6 +3,45 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "Leonida-Enhanced-Edition",
+      "filename": "Leonida-Enhanced-Edition_v3.4.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.4.0.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
+      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
+      "last_update": "2026-12-30",
+      "version": "v3.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
+    },
+    {
+      "name": "ps5-web-file-manager",
+      "filename": "ps5-web-file-manager_v1.19.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-web-file-manager_v1.19.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+      "description": "带网页界面的 PS5 文件管理器，默认在 8888 端口提供本地、USB 与网络文件管理，方便拷贝游戏转储。",
+      "last_update": "2026-12-30",
+      "version": "v1.19",
+      "category": "Utilities & Tools",
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+      "icon_key": "bafc4828a520a5c078400ac8c77d97d2de8b444d96f0de0f7a9e29c3d4c2bf6f"
+    },
+    {
+      "name": "ps5-account-tools",
+      "filename": "ps5-account-tools_v1.4.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-account-tools_v1.4.elf",
+      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
+      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
+      "description": "在 6769 端口提供网页，用来管理本地账号、离线激活、假登录并更换头像。",
+      "last_update": "2026-12-30",
+      "version": "v1.4",
+      "category": "Utilities & Tools",
+      "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
+      "icon_key": "76757bd917aac4d6f060dc3d78a52899ff763e692ecb4f5ab3fabae0cd258745"
+    },
+    {
       "name": "kstuff-ng-p2k",
       "filename": "kstuff-ng-p2k_v1.06-p2k.3.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.3.elf",
@@ -14,19 +53,6 @@
       "category": "System & Jailbreak",
       "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
       "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
-    },
-    {
-      "name": "Leonida-Enhanced-Edition",
-      "filename": "Leonida-Enhanced-Edition_v3.3.0.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.3.0.elf",
-      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
-      "description": "为 GTA VI 提供帧率调节和 120 Hz 输出，修复天气和降雨问题，并支持自定义电台。",
-      "last_update": "2026-12-29",
-      "version": "v3.3.0",
-      "category": "Utilities & Tools",
-      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c",
-      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
     },
     {
       "name": "ProsperoSunshine",
@@ -235,32 +261,6 @@
       "category": "Utilities & Tools",
       "checksum": "fc43bfad0f739861d5807a35580257eae35f3c5c3df9e57da98382d7c3e577d7",
       "icon_key": "23cc440a706d16fc83e0e2cfbcf5a1790bc3915d49a58c87a6adf9d20c3432c7"
-    },
-    {
-      "name": "ps5-web-file-manager",
-      "filename": "ps5-web-file-manager_v1.18.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-web-file-manager_v1.18.elf",
-      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-      "description": "带网页界面的 PS5 文件管理器，默认在 8888 端口提供本地、USB 与网络文件管理，方便拷贝游戏转储。",
-      "last_update": "2026-12-22",
-      "version": "v1.18",
-      "category": "Utilities & Tools",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "bafc4828a520a5c078400ac8c77d97d2de8b444d96f0de0f7a9e29c3d4c2bf6f"
-    },
-    {
-      "name": "ps5-account-tools",
-      "filename": "ps5-account-tools_v1.3.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/ps5-account-tools_v1.3.elf",
-      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
-      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
-      "description": "在 6769 端口提供网页，用来管理本地账号、离线激活、假登录并更换头像。",
-      "last_update": "2026-12-19",
-      "version": "v1.3",
-      "category": "Utilities & Tools",
-      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
-      "icon_key": "76757bd917aac4d6f060dc3d78a52899ff763e692ecb4f5ab3fabae0cd258745"
     },
     {
       "name": "FGNG",

@@ -1,11 +1,19 @@
 {
-  "kstuff-ng-p2k": {
-    "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
-    "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
-  },
   "Leonida-Enhanced-Edition": {
     "asset_pattern": "^leonida-ee\\.elf$",
     "firmware": "已折腾 PS5，仅限 GTA VI 01.003.001；13.00 已测试，14.00–14.22 未测试，14.23 及以上不支持"
+  },
+  "ps5-web-file-manager": {
+    "asset_pattern": "^web-file-mgr.*\\.elf$",
+    "firmware": "未声明"
+  },
+  "ps5-account-tools": {
+    "asset_pattern": "ps5-account-tools.*\\.elf$",
+    "firmware": "未声明"
+  },
+  "kstuff-ng-p2k": {
+    "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
+    "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
   },
   "ProsperoSunshine": {
     "asset_pattern": "^PPSA47989\\.zip$",
@@ -71,14 +79,6 @@
   "syslang-zh-Hant": {
     "asset_pattern": "^syslang\\-zh\\-Hant-v[0-9][0-9A-Za-z.+-]*\\.elf$",
     "firmware": "已在 4.03、12.20、13.60 测试"
-  },
-  "ps5-web-file-manager": {
-    "asset_pattern": "^web-file-mgr.*\\.elf$",
-    "firmware": "未声明"
-  },
-  "ps5-account-tools": {
-    "asset_pattern": "ps5-account-tools.*\\.elf$",
-    "firmware": "未声明"
   },
   "FGNG": {
     "asset_pattern": "^ps5-fg-ng-\\d+(?:\\.\\d+)+\\.elf$",
