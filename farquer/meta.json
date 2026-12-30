@@ -11,6 +11,10 @@
     "asset_pattern": "ps5-account-tools.*\\.elf$",
     "firmware": "未声明"
   },
+  "kraken-mount": {
+    "asset_pattern": "\\.elf$",
+    "firmware": "未声明"
+  },
   "kstuff-ng-p2k": {
     "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
     "firmware": "1.00–13.60（零售版 1.05、1.10、1.11、1.13 不支持 FPKG）"
@@ -27,10 +31,6 @@
   "ps5-cht-home": {
     "asset_pattern": "^ps5\\-cht\\-home\\.elf$",
     "firmware": "返回主页功能已在 12.40（PS5 Slim）测试"
-  },
-  "kraken-mount": {
-    "asset_pattern": "\\.elf$",
-    "firmware": "未声明"
   },
   "OmniPad-CE": {
     "asset_pattern": "^OmniPad-CE\\.elf$",
