@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
+    },
+    {
       "name": "Leonida-Enhanced-Edition",
       "filename": "Leonida-Enhanced-Edition_v3.4.0.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.4.0.elf",
@@ -53,19 +66,6 @@
       "category": "Utilities & Tools",
       "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "icon_key": "eba585ddab285e3fa4772dcb729428a12a859484416c033659732eaed6659cbc"
-    },
-    {
-      "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k_v1.06-p2k.3.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.3.elf",
-      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
-      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
-      "description": "Pharaoh2k 维护的 kstuff-ng 分支，提供 PS5 的 FPKG、FSELF 内核补丁与休眠恢复支持。",
-      "last_update": "2026-12-29",
-      "version": "v1.06-p2k.3",
-      "category": "System & Jailbreak",
-      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
-      "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
     },
     {
       "name": "ProsperoSunshine",
