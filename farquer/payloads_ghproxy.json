@@ -16,6 +16,19 @@
       "icon_key": "e79ceda7f1470b46d76712e5e796b3e507f9fca89184bbfc1021a943efffbed3"
     },
     {
+      "name": "PS5-Cleanup",
+      "filename": "PS5-Cleanup_v2.0.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-Cleanup_v2.0.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
+      "last_update": "2026-12-31",
+      "version": "v2.0",
+      "category": "Utilities & Tools",
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
+    },
+    {
       "name": "Leonida-Enhanced-Edition",
       "filename": "Leonida-Enhanced-Edition_v3.4.0.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/Leonida-Enhanced-Edition_v3.4.0.elf",
@@ -222,19 +235,6 @@
       "category": "Utilities & Tools",
       "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
       "icon_key": "ef5b986448272b07c55cc2b77176bbbf6b956c8c50472ed563878a4766a5d8f1"
-    },
-    {
-      "name": "PS5-Cleanup",
-      "filename": "PS5-Cleanup_v1.9.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/PS5-Cleanup_v1.9.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "description": "清理已折腾 PS5 上的残留数据，无需重装系统或恢复出厂。",
-      "last_update": "2026-12-23",
-      "version": "v1.9",
-      "category": "Utilities & Tools",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
       "name": "syslang-zh-Hans",
