@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "fgng汉化版",
+      "filename": "fgng汉化版_v4.0.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/fgng%E6%B1%89%E5%8C%96%E7%89%88_v4.0.elf",
+      "source": "https://github.com/farquer/ps5-payloads-mirror",
+      "source_direct": "https://github.com/farquer/ps5-payloads-mirror/blob/main/farquer/elf/fgng%E6%B1%89%E5%8C%96%E7%89%88_v4.0.elf",
+      "description": "GTA VI 的 FGNG 插帧工具汉化版，提供中文界面。",
+      "last_update": "2027-01-01",
+      "version": "v4.0",
+      "category": "Utilities & Tools",
+      "checksum": "de3e7df7a3980041bf058f2d5ec17f89b897c9a4f9ddab259bdda41f39d5678b",
+      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
+    },
+    {
       "name": "kstuff-ng-p2k",
       "filename": "kstuff-ng-p2k_v1.06-p2k.4.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.4.elf",

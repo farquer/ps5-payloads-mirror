@@ -3,7 +3,9 @@ import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 import catalog
+from farquer import update_payloads as updater
 
 class CatalogTests(unittest.TestCase):
     def setUp(self):
@@ -88,6 +90,25 @@ class CatalogTests(unittest.TestCase):
         catalog.save_catalog(payloads)
         self.assertEqual(json.loads(Path('farquer/payloads.json').read_text())['name'], 'farquer PS5 Payloads source')
         self.assertEqual(json.loads(Path('farquer/payloads_ghproxy.json').read_text())['name'], 'farquer PS5 Payloads source (proxy)')
+    def test_localized_payload_keeps_encoded_urls_and_shared_icon_after_refresh(self):
+        original = {'name': 'Demo'}
+        catalog.assign_icon(original, 'data:image/png;base64,aGVsbG8=')
+        localized = dict(original, name='demo汉化版', filename='demo汉化版_v4.0.elf')
+        catalog.save_catalog([localized, dict(original, name='Demo-Extra'), original])
+        root = Path.cwd()
+        with patch.multiple(updater, ROOT=root, JSON_FILE=str(catalog.CATALOG),
+                            PAYLOADS_DIR=str(root / 'farquer' / 'elf')):
+            updater.update_payloads()
+
+        for path in (catalog.CATALOG, catalog.CATALOG_GHPROXY):
+            item = json.loads(path.read_text())['payloads'][0]
+            self.assertEqual(item['filename'], localized['filename'])
+            self.assertTrue(item['url'].endswith('/demo%E6%B1%89%E5%8C%96%E7%89%88_v4.0.elf'))
+        row = next(line for line in Path('README.md').read_text().splitlines() if '**demo汉化版**' in line)
+        self.assertIn('/icon/Demo.png?', row)
+        self.assertIn('/demo%E6%B1%89%E5%8C%96%E7%89%88_v4.0.elf', row)
+        self.assertFalse(Path('farquer/icon/demo___.png').exists())
+
     def test_load_catalog_handles_wrapped_and_bare_formats(self):
         catalog.CATALOG.parent.mkdir(parents=True, exist_ok=True)
         catalog.CATALOG.write_text(json.dumps({'payloads': [{'name': 'Two'}]}))

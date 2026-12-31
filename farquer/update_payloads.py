@@ -211,8 +211,13 @@ def update_readme():
         last_update = item.get("last_update", "Unknown")
         source = item.get("source", "#")
         url = item.get("url", "#")
+        # Reuse the shortest ASCII name for a shared icon instead of replacing Chinese characters with underscores.
+        icon_item = item
+        if not name.isascii() and item.get("icon_key"):
+            shared = (p for p in payloads if p.get("icon_key") == item["icon_key"] and p["name"].isascii())
+            icon_item = min(shared, key=lambda p: len(p["name"]), default=item)
         table_rows.append(
-            f"| {readme_icon(item)} | **{name}** | `{version}` | {description} | {firmware} | `{last_update}` | [源码]({source}) | [下载]({url}) |"
+            f"| {readme_icon(icon_item)} | **{name}** | `{version}` | {description} | {firmware} | `{last_update}` | [源码]({source}) | [下载]({url}) |"
         )
         
     table_content = "\n".join(table_rows)
@@ -578,7 +583,7 @@ def update_payloads(target_name=None):
                 
     for item in payloads:
         if item.get("filename"):
-            item["url"] = f"{ELF_URL}/{item['filename']}"
+            item["url"] = f"{ELF_URL}/{urllib.parse.quote(item['filename'])}"
             
     payloads.sort(key=lambda x: x.get("last_update", ""), reverse=True)
     payloads = [reorder_item(p) for p in payloads]
