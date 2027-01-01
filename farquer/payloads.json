@@ -42,6 +42,32 @@
       "icon_key": "d5f53c53e211c9b75c1aabd1d0e90ccd64081c98084a51d7cb1349d706bd9e1c"
     },
     {
+      "name": "FGNG",
+      "filename": "FGNG_v1.0.1.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/FGNG_v1.0.1.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "description": "GTA VI 01.002.001 普通版（推荐），自带 MOTION 和 FSR3 插帧，无需电脑，与 LSFG4 版二选一。",
+      "last_update": "2026-12-31",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
+      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
+    },
+    {
+      "name": "FGNG-LSFG4",
+      "filename": "FGNG-LSFG4_v1.0.1.elf",
+      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/FGNG-LSFG4_v1.0.1.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf",
+      "description": "GTA VI 01.002.001 插帧版，4K 输出下可用自制数据包将 MOTION 换成 LSFG 4.0，保留 FSR3，无包时等同普通版。",
+      "last_update": "2026-12-31",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
+      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
+    },
+    {
       "name": "Leonida-Enhanced-Edition",
       "filename": "Leonida-Enhanced-Edition_v3.4.0.elf",
       "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/Leonida-Enhanced-Edition_v3.4.0.elf",
@@ -274,32 +300,6 @@
       "category": "Utilities & Tools",
       "checksum": "fc43bfad0f739861d5807a35580257eae35f3c5c3df9e57da98382d7c3e577d7",
       "icon_key": "23cc440a706d16fc83e0e2cfbcf5a1790bc3915d49a58c87a6adf9d20c3432c7"
-    },
-    {
-      "name": "FGNG",
-      "filename": "FGNG_v1.0.0.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/FGNG_v1.0.0.elf",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "description": "GTA VI 01.002.001 普通版（推荐），自带 MOTION 和 FSR3 插帧，无需电脑，与 LSFG4 版二选一。",
-      "last_update": "2026-12-19",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
-      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
-    },
-    {
-      "name": "FGNG-LSFG4",
-      "filename": "FGNG-LSFG4_v1.0.0.elf",
-      "url": "https://raw.githubusercontent.com/farquer/ps5-payloads-mirror/main/farquer/elf/FGNG-LSFG4_v1.0.0.elf",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
-      "description": "GTA VI 01.002.001 插帧版，4K 输出下可用自制数据包将 MOTION 换成 LSFG 4.0，保留 FSR3，无包时等同普通版。",
-      "last_update": "2026-12-19",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
-      "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
     },
     {
       "name": "LPZ-Framegen",
