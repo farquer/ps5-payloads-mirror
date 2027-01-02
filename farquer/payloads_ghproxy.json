@@ -16,6 +16,19 @@
       "icon_key": "589f0451f468bf7c342a8a953a05b8b23db3412b2dcea4065588c0cf5fc2bc2c"
     },
     {
+      "name": "nexHEN",
+      "filename": "nexHEN_v2.00.elf",
+      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v2.00.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
+      "last_update": "2027-01-02",
+      "version": "v2.00",
+      "category": "System & Jailbreak",
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
+      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
+    },
+    {
       "name": "kstuff-ng-p2k",
       "filename": "kstuff-ng-p2k_v1.06-p2k.5.elf",
       "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/kstuff-ng-p2k_v1.06-p2k.5.elf",
@@ -222,19 +235,6 @@
       "category": "System & Jailbreak",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "icon_key": "adea7a229ccc70848ee3a17adb7b1bef64e00e10273f1165ca8bb11b2e53040f"
-    },
-    {
-      "name": "nexHEN",
-      "filename": "nexHEN_v1.50.elf",
-      "url": "https://cdn.jsdelivr.net/gh/farquer/ps5-payloads-mirror@main/farquer/elf/nexHEN_v1.50.elf",
-      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "description": "一套用于 PS4 和 PS5 的自制程序启用器，带原生工具箱和即时插件。",
-      "last_update": "2026-12-25",
-      "version": "v1.50",
-      "category": "System & Jailbreak",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-      "icon_key": "157b3f75dae55fd2fc5f8dc25749bcc3009cccde67d83cd7dfbd2d675d22ef4f"
     },
     {
       "name": "HearBridge-PS5",
